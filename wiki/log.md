@@ -4,6 +4,24 @@ Append-only лог усіх операцій над wiki.
 
 ---
 
+## 2026-11-30 — щотижневий competitive watch: найспокійніший тиждень спостереження — усі чотири конкуренти синхронно без змін
+
+Запуск `competitive-watch-agent` за планом (кроки 0-4 з `.claude/agents/competitive-watch-agent.md`, виконані напряму в цій сесії, синхронно, без Agent/Task tool — за прямою вказівкою в prompt'і тригера). `git pull origin main` — HEAD вже на останньому коміті origin/main, без змін. Рівний тижневий цикл (2026-11-23 — 2026-11-30), без пропуску.
+
+Прожено `competitor-site-watch` по всіх чотирьох конкурентах з [competitors/index.md](competitors/index.md). Усі чотири домени (`preply.com`, `www.superprof.pl`, `www.gostudent.org`, `tutlo.com`) знову підтвердили `ENOTFOUND` при WebFetch — 12-й тиждень поспіль для Preply/Superprof, дев'ятий для GoStudent/Tutlo. Перемкнулись на WebSearch для всіх.
+
+У Preply — заявлений Black Friday промо (-40% на Personal/Family) так і не отримав офіційного підтвердження навіть в останні дні власного заявленого вікна (22.11–01.12); нових M&A/фінансування, окрім вже відомої угоди з Chatterbox, не знайдено. У Superprof — без нової угоди, пауза від Tutors.com (09.09) наближається до 3 місяців (7-й тиждень поспіль без підтвердження Karta Ucznia). У GoStudent — без руху по угоді Berlitz Deutschland, дедлайн closing тепер менше ніж за 4-5 тижнів. У Tutlo — другий тиждень поспіль без нових деталей, цінова плутанина (29/22/16,5/149 zł) лишається нерозв'язаною.
+
+Накопичувальну Figma-дошку дописано новою колонкою 2026-11-30 (header + 4 week-cells, клоновано зі стилю колонки 2026-11-23 через `use_figma`/`figma-use` skill; auto-layout розширив усі контейнери автоматично) — перевірено скріншотами, текст не обрізається, стиль узгоджений з попередніми колонками (11-та колонка загалом).
+
+Оновлено:
+- `wiki/competitors/preply.md`, `superprof.md`, `gostudent.md`, `tutlo.md` — додано датовані записи [2026-11-30], оновлено `Last updated`
+- `wiki/competitors/reviews/2026-11-30-weekly-brief.md` — створено новий тижневий бриф
+- `wiki/competitors/index.md` — таблиця останніх записів, посилання на новий бриф, нотатка про Figma-дошку (11 колонок)
+- `wiki/index.md` — оновлено описи сторінок конкурентів і список тижневих брифів
+
+---
+
 ## 2026-11-23 — щотижневий competitive watch: заявлений Black Friday промо Preply не підтверджено навіть у активному вікні, Superprof/GoStudent/Tutlo без суттєвих змін
 
 Запуск `competitive-watch-agent` за планом (кроки 0-4 з `.claude/agents/competitive-watch-agent.md`, виконані напряму в цій сесії, синхронно, без Agent/Task tool — за прямою вказівкою в prompt'і тригера, щоб уникнути повторення випадку втраченого background-результату). `git pull origin main` — HEAD вже на останньому коміті origin/main, без змін. Рівний тижневий цикл (2026-11-16 — 2026-11-23), без пропуску.
