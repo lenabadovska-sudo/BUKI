@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ---
 
@@ -529,6 +529,19 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 
 - **Preply — Newsweek "America's Best Online Platforms 2026"**: за сторінкою About us Preply — 2-ге місце в категорії Education & Learning, датовано 01.07.2026; на сторінках рейтингу Newsweek позицію Preply підтвердити не вдалося (needs verification) (source: [preply.com/about-us](https://preply.com/en/about-us), [rankings.newsweek.com](https://rankings.newsweek.com/americas-best-online-platforms-2026/business-career-education)). Тональність: позитивна для Preply (нагорода/PR-актив для US-ринку).
 - **dev.ua — "Preply вперше викупив акції у своїх співробітників"**: програма викупу акцій у працівників до можливого IPO; точну дату публікації зі сніпета не видно, за ID у URL — орієнтовно травень 2026 (assumption) (source: [dev.ua](https://dev.ua/news/preply-vpershe-vykupyv-aktsii-u-svoikh-spivrobitnykiv-1777970261)). Тональність: нейтрально-позитивна (сигнал фінансової стабільності, HR-бренд). Варто додати в [preply.md](preply.md).
+
+## [2026-12-02] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-01.
+
+**Результат: нових датованих згадок за вікно (01–02.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — передруки дослідження Inweb × BUKI (forbes.ua 12.10.2026), матеріали osvita.ua про НМТ і англійську, профілі education.ua, вакансії DOU (жовтень–листопад 2026 — найм, а не медіа-згадки) (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879), [osvita.ua](https://osvita.ua/news/97411/)); BUKI School — Trustpilot (165 відгуків) без нових дат (source: [trustpilot.com](https://uk.trustpilot.com/review/bukischool.com.ua)); BUKI PL — Trustpilot (302–304 відгуки, січень–березень 2026), PAP, спонсорований огляд portaloswiatowy.pl (06.11.2026) — вже залоговано (source: [trustpilot.com](https://ca.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Progress Report (01.10.2026), Series D (січень 2026), викуп акцій у працівників, Newsweek-рейтинг, AI-стажування — вже залоговано / в [preply.md](preply.md) (source: [morningstar.com](https://www.morningstar.com/news/pr-newswire/20261001ne60529/preplys-first-annual-progress-report-finds-nearly-half-of-learners-struggle-to-apply-what-they-learn-in-real-life-despite-having-more-access-to-learning-than-ever-before)); Preply Cyber Monday 2026 — офіційного анонсу так і не знайдено; національні результати EY Entrepreneur Of The Year 2026 (CEO Preply Kirill Bigai — фіналіст регіону New England) у пошуку досі не з'явилися, хоча церемонія мала відбутися в листопаді (needs verification) (source: [ey.com](https://www.ey.com/en_us/newsroom/2026/07/ey-us-announces-entrepreneur-of-the-year-2026-regional-award-winners), [preply.com](https://preply.com/en/blog/preply-co-founder-and-ceo-kirill-bigai-named-entrepreneur-of-the-year-2026-new-england-finalist-by-ey-us/)); Superprof — останній прес-реліз GlobeNewswire (15.01.2026, "Digital Backlash") вже в [superprof.md](superprof.md), решта — блог і Trustpilot без нових дат (source: [financialcontent.com](https://markets.financialcontent.com/wedbush/news/publisher/superprof)); Tutlo — лише спонсорований огляд portaloswiatowy.pl (вже залоговано) (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — dev.ua про інсайти співзасновника з подій DeepMind (вже залоговано) (source: [dev.ua](https://dev.ua/news/insaity-z-iventiv-deepmind-1781255088)); AllRight, Znohub — релевантних нових згадок не знайдено (needs verification: WebSearch не підтримує фільтр за датою публікації; dou.ua недоступний із сесії для перевірки дат).
+
+**Раніше не залоговане, але поза вікном / без дати (як нові згадки не внесено):**
+
+- **DOU — інтерв'ю з співзасновником Mathema Павлом Педенком** ("1,4 млн уроків математики, продакт-менеджери і вихід Wise з України"): чому будує платформу для математики, чи замінить AI репетиторів; Педенко — ексPM MacPaw, Preply, Wise. Дату публікації перевірити не вдалося (needs verification) (source: [dou.ua](https://dou.ua/lenta/interviews/pavlo-pedenko-mathema/)). Тональність: позитивна для Mathema (founder-PR, тема "AI vs репетитор").
+- **DOU — "Preply хоче найняти сотню інженерів та розширити ШІ-команду"** (інтерв'ю CTO Дмитра Волошина про плани на 2026; хаби — Київ, Барселона, Лондон); за контекстом — орієнтовно січень 2026 (assumption) (source: [dou.ua](https://dou.ua/lenta/news/preply-hiring-100-engineers/), [dou.ua](https://dou.ua/lenta/interviews/voloshyn-cto-preply-about-plans-2026/)). Тональність: нейтрально-позитивна (HR-бренд, AI-позиціонування).
 
 ## Related pages
 
