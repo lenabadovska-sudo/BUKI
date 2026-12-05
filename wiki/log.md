@@ -811,3 +811,8 @@ Figma-дошка: додано нову колонку **2026-10-12** у всі�
 
 - Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: нових згадок не знайдено. Лист не надсилався. Окремо зафіксовано 2 раніше не залоговані знахідки поза вікном / без дати (SaaS Rise про bootstrapped-ріст Preply; спонсорований матеріал Preply на Axios).
 - `wiki/competitors/media-monitoring.md` — додано запис 2026-12-04, оновлено `Last updated`.
+
+## [2026-12-05] медіамоніторинг
+
+- Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: нових згадок не знайдено. Лист не надсилався. Окремо зафіксовано 2 раніше не залоговані знахідки (не медіа-згадка / без дати): трекер реклами Preply у Meta Ad Library на sprites.ai (01.12.2026); дослідження Mathema про адаптацію українських дітей у Польщі (education.ua).
+- `wiki/competitors/media-monitoring.md` — додано запис 2026-12-05, оновлено `Last updated`.

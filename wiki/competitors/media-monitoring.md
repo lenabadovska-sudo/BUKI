@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ---
 
@@ -563,6 +563,19 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 
 - **SaaS Rise — "Preply CEO on Bootstrapped $1.2B Growth"**: розбір шляху Preply до оцінки $1,2 млрд і data-driven прайсингу; за міткою видачі — орієнтовно серпень 2026 (assumption) (source: [saasrise.com](https://www.saasrise.com/news/preply-ceo-details-bootstrapped-path-to-12-b-valuation-and-datadriven-pricing-9aa2e403-02e1-4496-adac-9fa75ea82eae)). Тональність: позитивна для Preply.
 - **Axios (sponsored) — "Preply is building the world's best AI for language learning, powered by real tutors"**: оплачений контент Preply, дата не вказана (needs verification) (source: [axios.com](https://www.axios.com/sponsored/preply-is-building-the-worlds-best-ai-for-language-learning-powered-by-real-tutors)). Тональність: позитивна (власний PR, позиціонування "AI + живі репетитори").
+
+## [2026-12-05] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-04.
+
+**Результат: нових датованих згадок за вікно (04–05.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — передруки дослідження Inweb × BUKI (forbes.ua 12.10.2026), osvita.ua про НМТ і англійську, профілі education.ua, вакансії DOU (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI School — Trustpilot (165 відгуків) без нових дат (source: [trustpilot.com](https://uk.trustpilot.com/review/bukischool.com.ua)); BUKI PL — Trustpilot (302–305 відгуків, TrustScore 4.5), PAP, rmf24.pl, спонсорований огляд portaloswiatowy.pl — вже залоговано (source: [trustpilot.com](https://se.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Series D (січень 2026), 150 000 репетиторів / Progress Report (01.10.2026), AI-функції (серпень 2025), Black Friday на copycatcafe.com — вже залоговано / в [preply.md](preply.md) (source: [androidguys.com](https://androidguys.com/news/preply-hits-150k-tutors-as-new-study-shows-human-teachers-beat-apps-9-to-1-on-motivation/), [copycatcafe.com](https://copycatcafe.com/blog/preply-black-friday)); Preply PL — лише профілі репетиторів без дат; Superprof — cfnews.net / frenchweb.fr про M&A і ціль 100 M€ виручки у 2026 — вже в [superprof.md](superprof.md), Trustpilot без нових дат (source: [cfnews.net](https://www.cfnews.net/L-actualite/International/Operations/M-A/Majoritaire/Superprof-decroche-la-meilleure-note-outre-Atlantique-729670)); Tutlo — спонсорований огляд portaloswiatowy.pl і pracuj.pl без нових дат (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — архівні матеріали education.ua (курс Canva + AI, 2024), огляд osvita.ua "сайти для математики 2026" (source: [osvita.ua](https://osvita.ua/school/96073/)); AllRight — Trustpilot (378 відгуків), архівні Future Perfect, вакансія DOU (08.09.2026) (source: [trustpilot.com](https://ca.trustpilot.com/review/allright.io)); Znohub — лише архівні анонси пробного НМТ; у видачі про НМТ-2027 Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане в цьому логу, але не медіа-згадка / без дати (як нові згадки не внесено):**
+
+- **sprites.ai — трекер реклами Preply у Meta Ad Library**: за станом на 01.12.2026 — 1 946 активних оголошень Preply (з 11 048 за весь час, щонайменше з квітня 2026); це сторонній агрегатор, а не медіа-публікація, цифри — needs verification (source: [sprites.ai](https://www.sprites.ai/preply-ads)). Тональність: нейтральна. Корисно як бенчмарк обсягу paid-креативів Preply для [creatives/index.md](../creatives/index.md).
+- **education.ua — дослідження Mathema про навчання та адаптацію українських дітей у Польщі**: дату публікації зі сніпета не видно (needs verification) (source: [education.ua](https://www.education.ua/blog/courses/math/)). Тональність: позитивна для Mathema (research-PR на сегмент українців у PL — перетин із цільовою аудиторією BUKI PL).
 
 ## Related pages
 
