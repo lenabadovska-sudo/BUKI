@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 ---
 
@@ -576,6 +576,19 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 
 - **sprites.ai — трекер реклами Preply у Meta Ad Library**: за станом на 01.12.2026 — 1 946 активних оголошень Preply (з 11 048 за весь час, щонайменше з квітня 2026); це сторонній агрегатор, а не медіа-публікація, цифри — needs verification (source: [sprites.ai](https://www.sprites.ai/preply-ads)). Тональність: нейтральна. Корисно як бенчмарк обсягу paid-креативів Preply для [creatives/index.md](../creatives/index.md).
 - **education.ua — дослідження Mathema про навчання та адаптацію українських дітей у Польщі**: дату публікації зі сніпета не видно (needs verification) (source: [education.ua](https://www.education.ua/blog/courses/math/)). Тональність: позитивна для Mathema (research-PR на сегмент українців у PL — перетин із цільовою аудиторією BUKI PL).
+
+## [2026-12-06] — перевірка
+
+Перевірено WebSearch (укр., пол., англ., фр. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-05.
+
+**Результат: нових датованих згадок за вікно (05–06.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — передруки дослідження Inweb × BUKI (forbes.ua 12.10.2026, novyny.live), glavcom.ua та espreso.tv про вартість підготовки до НМТ, профілі education.ua, вакансії DOU — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879), [novyny.live](https://novyny.live/ekonomi/ukrayintsi-bilshe-platiat-za-navchannia-iak-zminilisia-tsini-na-repetitoriv-349434.html)); BUKI PL — Trustpilot (302–305 відгуків, TrustScore 4.5), PAP, спонсорований огляд portaloswiatowy.pl — вже залоговано (source: [trustpilot.com](https://se.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — офіційних анонсів за грудень немає; у видачі лише sprites.ai (1 946 активних оголошень у Meta Ad Library, 01.12.2026), copycatcafe.com про Black Friday, архівні інтерв'ю Forbes/DOU — вже залоговано (source: [sprites.ai](https://www.sprites.ai/preply-ads), [copycatcafe.com](https://copycatcafe.com/blog/preply-black-friday)); Preply PL — лише help.preply.com і профілі репетиторів без дат; Superprof — блог (статті до жовтня 2026), Tutors.com (10.09.2026) — вже в [superprof.md](superprof.md) (source: [fusacq.com](https://www.fusacq.com/buzz/superprof-rachete-tutors-com-pour-renforcer-sa-position-aux-etats-unis-a260517)); Tutlo — лише спонсорований огляд portaloswiatowy.pl (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — архівні матеріали МОН / fakty.com.ua (2022–2024), огляд osvita.ua "сайти для математики 2026" (source: [osvita.ua](https://osvita.ua/school/96073/)); AllRight — Trustpilot (378 відгуків), архівні Future Perfect (2024) і Forbes (2023) (source: [trustpilot.com](https://ca.trustpilot.com/review/allright.io)); Znohub — лише архівні анонси пробного НМТ (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації; osvita.ua та itutoronline.com недоступні з сесії для перевірки дат).
+
+**Раніше не залоговане в цьому логу, але без дати / не медіа-згадка (як нові згадки не внесено):**
+
+- **osvita.ua — "Цікаві уроки англійської для дітей 7–9 років"**: поради про ігри, інтереси дитини й AI-практику; чи це матеріал AllRight (або іншої школи) і дату публікації підтвердити не вдалося (needs verification) (source: [osvita.ua](https://osvita.ua/news/98170/)). Тональність: нейтральна.
+- **kinescope.com / tabswire.com — огляди "Superprof Reviews 2026" і "Preply Review 2026"**: SEO-огляди без чіткої дати, не новини (source: [kinescope.com](https://kinescope.com/edtech-map/superprof), [tabswire.com](https://tabswire.com/preply-review/)). Тональність: нейтральна.
 
 ## Related pages
 
