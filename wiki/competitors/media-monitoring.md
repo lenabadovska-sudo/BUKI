@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 ---
 
@@ -589,6 +589,18 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 
 - **osvita.ua — "Цікаві уроки англійської для дітей 7–9 років"**: поради про ігри, інтереси дитини й AI-практику; чи це матеріал AllRight (або іншої школи) і дату публікації підтвердити не вдалося (needs verification) (source: [osvita.ua](https://osvita.ua/news/98170/)). Тональність: нейтральна.
 - **kinescope.com / tabswire.com — огляди "Superprof Reviews 2026" і "Preply Review 2026"**: SEO-огляди без чіткої дати, не новини (source: [kinescope.com](https://kinescope.com/edtech-map/superprof), [tabswire.com](https://tabswire.com/preply-review/)). Тональність: нейтральна.
+
+## [2026-12-07] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-06.
+
+**Результат: нових датованих згадок за вікно (06–07.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026), osvita.ua про НМТ, профілі education.ua, вакансії DOU, Trustpilot BUKI School (165 відгуків) — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879), [trustpilot.com](https://uk.trustpilot.com/review/bukischool.com.ua)); BUKI PL — Trustpilot (302–304 відгуки), PAP, спонсорований огляд portaloswiatowy.pl — вже залоговано (source: [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — угода з Chatterbox (вже залоговано 2026-11-23), Progress Report (01.10.2026), Series D (січень 2026), викуп акцій у співробітників (dev.ua), план найму 100 інженерів (DOU), Trustpilot (~22,5 тис. відгуків) без нових дат — вже в [preply.md](preply.md) (source: [morningstar.com](https://www.morningstar.com/news/pr-newswire/20261001ne60529/preplys-first-annual-progress-report-finds-nearly-half-of-learners-struggle-to-apply-what-they-learn-in-real-life-despite-having-more-access-to-learning-than-ever-before), [dealroom.co](https://dealroom.co/news/176067-preply-acquires-refugee-staffed-language-startup-chatterbox/)); Superprof — cfnews.net / fusacq.com про M&A (Tutors.com, Ripetizioni.it), Trustpilot superprof.fr — вже в [superprof.md](superprof.md) (source: [cfnews.net](https://www.cfnews.net/L-actualite/International/Operations/M-A/Majoritaire/Superprof-decroche-la-meilleure-note-outre-Atlantique-729670)); Tutlo — спонсорований огляд portaloswiatowy.pl (06.11.2026) і профіль pracuj.pl — вже залоговано (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — дослідження про адаптацію українських дітей у Польщі (education.ua, вже залоговано 2026-12-05) (source: [education.ua](https://www.education.ua/blog/48925/)); AllRight — архівні Future Perfect (2024), Forbes (2021–2023), Trustpilot (378 відгуків) (source: [kmu.gov.ua](https://www.kmu.gov.ua/news/bezoplatna-anhliiska-dlia-ditei-onlain-shkola-all-right-pryiednalasia-do-movnoi-prohramy-future-perfect)); Znohub — лише архівний анонс пробного НМТ; у видачі про зміни НМТ-2027 Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане в цьому логу, але без дати (як нову згадку не внесено):**
+
+- **dev.ua — співзасновник Mathema ділиться інсайтами з закритих подій DeepMind**: дату публікації зі сніпета не видно (needs verification) (source: [dev.ua](https://dev.ua/en/news?page=108)). Тональність: нейтрально-позитивна для Mathema (експертний PR засновника).
 
 ## Related pages
 
