@@ -844,3 +844,8 @@ Figma-дошка: додано нову колонку **2026-10-12** у всі�
 
 - Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: нових згадок не знайдено. Лист не надсилався. Окремо зафіксовано 1 раніше не залоговану знахідку без дати (dev.ua: співзасновник Mathema про закриті події DeepMind).
 - `wiki/competitors/media-monitoring.md` — додано запис 2026-12-07, оновлено `Last updated`.
+
+## [2026-12-08] медіамоніторинг
+
+- Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: нових згадок не знайдено. Лист не надсилався. Окремо зафіксовано кілька раніше не залогованих знахідок без дати (SEO-огляди Preply на neuralpuls.com / studyverso.com, startuphub.ai, кейс Preply на digital-skills-jobs.europa.eu, cenauslug.pl).
+- `wiki/competitors/media-monitoring.md` — додано запис 2026-12-08, оновлено `Last updated`.
