@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 ---
 
@@ -615,6 +615,18 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 - **neuralpuls.com — "Preply Review 2026 — Best Platform to Learn with AI Tutors?"** і **studyverso.com — "Preply Hits Unicorn Status: Why AI Tutors Are Beating Duolingo in 2026"**: SEO-огляди без чіткої дати; studyverso містить непідтверджені цифри (needs verification) (source: [neuralpuls.com](https://neuralpuls.com/journal/preply-ai-tutors-review-2026), [studyverso.com](https://studyverso.com/en-preply-hits-unicorn-status-why-ai-tutors-are-beating/)). Тональність: позитивна для Preply.
 - **startuphub.ai — "Preply Integrates AI and Human Tutors for Personalized Learning"** (2026, точна дата не видна) і **digital-skills-jobs.europa.eu** — кейс Preply як "ukrainian edtech unicorn" у розділі good practices ЄС (дата не вказана) (needs verification) (source: [startuphub.ai](https://www.startuphub.ai/ai-news/artificial-intelligence/2026/preply-integrates-ai-and-human-tutors-for-personalized-learning), [digital-skills-jobs.europa.eu](https://digital-skills-jobs.europa.eu/en/impact-shapers/good-practices/preply-ukrainian-edtech-startup-global-unicorn-scaling-ai-enhanced)). Тональність: позитивна.
 - **cenauslug.pl — "Korepetycje online: ile kosztują lekcje z polskiego i matematyki"**: поради про ціни онлайн-репетиторства в PL, дата не видна (source: [cenauslug.pl](https://cenauslug.pl/poradniki/korepetycje-online-ile-kosztuja-lekcje-z-polskiego-i-matematyki)). Тональність: нейтральна.
+
+## [2026-12-09] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-08.
+
+**Результат: нових датованих згадок за вікно (08–09.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026), osvita.ua про НМТ і англійську, профілі education.ua, вакансії DOU, Trustpilot BUKI School (165 відгуків) — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — Trustpilot (302–305 відгуків, TrustScore 4.5), PAP — вже залоговано (source: [trustpilot.com](https://se.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Chatterbox, Series D (січень 2026), Progress Report (01.10.2026), 150 000 репетиторів, найм 100 інженерів, викуп акцій — вже залоговано / в [preply.md](preply.md) (source: [dealroom.co](https://dealroom.co/news/176067-preply-acquires-refugee-staffed-language-startup-chatterbox/), [androidguys.com](https://androidguys.com/news/preply-hits-150k-tutors-as-new-study-shows-human-teachers-beat-apps-9-to-1-on-motivation/)); Preply PL — лише help.preply.com і профілі репетиторів без дат; Superprof — поглинання Tutors.com (08–09.09.2026, Maddyness UK та ін.), блог (до жовтня 2026), Trustpilot superprof.fr — вже в [superprof.md](superprof.md) (source: [maddyness.com](https://www.maddyness.com/uk/2026/09/09/superprof-acquires-major-us-online-tutoring-platform-to-accelerate-its-expansion-across-the-atlantic/)); Tutlo — спонсорований огляд portaloswiatowy.pl (06.11.2026) і профіль pracuj.pl (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — архівні матеріали МОН / fakty.com.ua / forbes.ua (2022–2024), огляд osvita.ua "сайти для математики 2026" (source: [osvita.ua](https://osvita.ua/school/96073/)); AllRight — Future Perfect (kmu.gov.ua), Trustpilot (378 відгуків), вакансії DOU (source: [kmu.gov.ua](https://www.kmu.gov.ua/news/bezoplatna-anhliiska-dlia-ditei-onlain-shkola-all-right-pryiednalasia-do-movnoi-prohramy-future-perfect)); Znohub — лише архівні анонси пробного НМТ; у видачі про НМТ-2027 Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане в цьому логу, але без дати (як нову згадку не внесено):**
+
+- **innovationlibrary.com — "Preply: The Online Language Tutor Platform Hit $1.2B"**: кейс-огляд шляху Preply до оцінки $1,2 млрд, дата не видна (needs verification) (source: [innovationlibrary.com](https://innovationlibrary.com/articles/preply-the-online-language-tutor-platform-hit-1-2b)). Тональність: позитивна для Preply.
 
 ## Related pages
 
