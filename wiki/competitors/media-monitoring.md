@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 ---
 
@@ -627,6 +627,18 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Раніше не залоговане в цьому логу, але без дати (як нову згадку не внесено):**
 
 - **innovationlibrary.com — "Preply: The Online Language Tutor Platform Hit $1.2B"**: кейс-огляд шляху Preply до оцінки $1,2 млрд, дата не видна (needs verification) (source: [innovationlibrary.com](https://innovationlibrary.com/articles/preply-the-online-language-tutor-platform-hit-1-2b)). Тональність: позитивна для Preply.
+
+## [2026-12-10] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-09.
+
+**Результат: нових датованих згадок за вікно (09–10.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026), osvita.ua про НМТ і англійську, профілі education.ua, вакансії DOU, Trustpilot BUKI School (165 відгуків) і buki.com.ua (224 відгуки), vidhuk.ua / realreviews.io без нових дат — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879), [trustpilot.com](https://uk.trustpilot.com/review/bukischool.com.ua)); BUKI PL — Trustpilot (302–305 відгуків, TrustScore 4.5), PAP, спонсорований огляд portaloswiatowy.pl — вже залоговано (source: [trustpilot.com](https://ca.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Series D (січень 2026), 150 000 репетиторів (01.10.2026), інтерв'ю CTO на DOU, найм 100 інженерів, викуп акцій, itc.ua (08.05.2026), copycatcafe.com про Black Friday — вже залоговано / в [preply.md](preply.md); нові вакансії Preply на jobs.dou.ua (зокрема від 03.12.2026) — це hiring, не медіа-згадка (source: [androidguys.com](https://androidguys.com/news/preply-hits-150k-tutors-as-new-study-shows-human-teachers-beat-apps-9-to-1-on-motivation/), [jobs.dou.ua](https://jobs.dou.ua/companies/preply/vacancies/381854/)); Preply PL — help.preply.com, профілі репетиторів, огляди univext.com (вже залоговано); Superprof — Tutors.com (08.09.2026), Ripetizioni.it (07.05.2026), cfnews.net / planetegrandesecoles.com — вже в [superprof.md](superprof.md) (source: [natlawreview.com](https://natlawreview.com/press-releases/superprof-acquires-tutorscom-becomes-number-one-tutoring-platform-united)); Superprof PL — PAP, Semrush, se.pl, cenauslug.pl — вже залоговано; Tutlo — спонсорований огляд portaloswiatowy.pl (06.11.2026) (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — education.ua (курс для вчителів 2024, дослідження про дітей у Польщі), osvita.ua "сайти для математики 2026", вакансія rocketjobs.pl, picodi — без нових дат (source: [education.ua](https://www.education.ua/blog/courses/math/), [osvita.ua](https://osvita.ua/school/96073/)); AllRight — Future Perfect (kmu.gov.ua, 2024), Trustpilot (378 відгуків), курси education.ua (квітень 2026), вакансії DOU (source: [kmu.gov.ua](https://www.kmu.gov.ua/news/bezoplatna-anhliiska-dlia-ditei-onlain-shkola-all-right-pryiednalasia-do-movnoi-prohramy-future-perfect)); Znohub — лише архівні анонси пробного НМТ; у видачі про НМТ-2027 Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане в цьому логу, але не медіа-згадка (як нову згадку не внесено):**
+
+- **twelve-pubs-of-preply.netlify.app — "12 Pubs of Preply 2026"**: сторінка-маршрут лондонського pub crawl Preply на 10.12.2026 (схоже на внутрішню корпоративну подію / фан-сайт, не офіційний анонс) (needs verification) (source: [twelve-pubs-of-preply.netlify.app](https://twelve-pubs-of-preply.netlify.app/)). Тональність: нейтральна.
 
 ## Related pages
 
