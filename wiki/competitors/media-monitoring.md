@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ---
 
@@ -639,6 +639,20 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Раніше не залоговане в цьому логу, але не медіа-згадка (як нову згадку не внесено):**
 
 - **twelve-pubs-of-preply.netlify.app — "12 Pubs of Preply 2026"**: сторінка-маршрут лондонського pub crawl Preply на 10.12.2026 (схоже на внутрішню корпоративну подію / фан-сайт, не офіційний анонс) (needs verification) (source: [twelve-pubs-of-preply.netlify.app](https://twelve-pubs-of-preply.netlify.app/)). Тональність: нейтральна.
+
+## [2026-12-11] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-10.
+
+**Результат: нових датованих згадок за вікно (10–11.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026), osvita.ua про НМТ і англійську, профілі education.ua, вакансії DOU, Trustpilot BUKI School (165 відгуків) — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — Trustpilot (302–305 відгуків), PAP, спонсорований огляд portaloswiatowy.pl — вже залоговано (source: [trustpilot.com](https://se.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Chatterbox, Series D (січень 2026), Progress Report (01.10.2026), інтерв'ю CTO на DOU, викуп акцій (dev.ua), AI-функції (серпень 2025) — вже залоговано / в [preply.md](preply.md) (source: [dealroom.co](https://dealroom.co/news/176067-preply-acquires-refugee-staffed-language-startup-chatterbox/), [morningstar.com](https://www.morningstar.com/news/pr-newswire/20261001ne60529/preplys-first-annual-progress-report-finds-nearly-half-of-learners-struggle-to-apply-what-they-learn-in-real-life-despite-having-more-access-to-learning-than-ever-before)); Preply PL — лише профілі репетиторів і PR Newswire PL про Series D; Superprof — cfnews.net / frenchweb.fr / planetegrandesecoles.com про M&A і ціль 100 M€, Trustpilot superprof.fr — вже в [superprof.md](superprof.md) (source: [cfnews.net](https://www.cfnews.net/L-actualite/International/Operations/M-A/Majoritaire/Superprof-decroche-la-meilleure-note-outre-Atlantique-729670)); Tutlo — спонсорований огляд portaloswiatowy.pl і профіль pracuj.pl (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — дослідження про українських дітей у Польщі (education.ua), dev.ua про співзасновника і DeepMind — вже залоговано (source: [education.ua](https://www.education.ua/blog/48925/)); AllRight — Future Perfect (kmu.gov.ua), Trustpilot (378 відгуків), курси education.ua, вакансії DOU (source: [kmu.gov.ua](https://www.kmu.gov.ua/news/bezoplatna-anhliiska-dlia-ditei-onlain-shkola-all-right-pryiednalasia-do-movnoi-prohramy-future-perfect)); Znohub — лише архівні анонси пробного НМТ (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане в цьому логу, але поза вікном / без дати (як нові згадки не внесено):**
+
+- **newsference.com / ageforai.com — Preply запускає AI-підсумки уроків на базі OpenAI**: агрегатори датують новину 11–12.06.2026, тобто поза вікном (needs verification) (source: [newsference.com](https://newsference.com/c/preply-ai-language-tutoring-personalized), [ageforai.com](https://ageforai.com/news/brief/how-preply-combines-ai-and-human-tutors-to-personalize-learning-f0462e2e7d8254fe)). Тональність: позитивна для Preply.
+- **xyz.pl — матеріал про польську AI-школу мов Fluentbe**: Preply згадано як найбільшу у світі платформу-посередника (180 країн, 100 тис.+ репетиторів, 90+ мов); дату не видно (needs verification) (source: [xyz.pl](https://xyz.pl/?p=220288)). Тональність: нейтральна.
+- **education.ua (02.10.2026) "Як готуватися до НМТ 2027" і zaxid.net "НМТ-2027: чому варто починати підготовку вже цього літа"**: огляди варіантів підготовки до НМТ; чи згадано Znohub/BUKI у тексті, зі сніпета не видно (needs verification) (source: [education.ua](https://www.education.ua/news/2026/10/02/yak-hotuvatysia-do-nmt-2027-osoblyvosti-dostupnykh-variantiv/), [zaxid.net](https://zaxid.net/nmt_2027_chomu_varto_pochinati_pidgotovku_vzhe_tsogo_lita_n1641803)). Тональність: нейтральна.
 
 ## Related pages
 
