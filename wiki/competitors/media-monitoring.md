@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 ---
 
@@ -653,6 +653,18 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 - **newsference.com / ageforai.com — Preply запускає AI-підсумки уроків на базі OpenAI**: агрегатори датують новину 11–12.06.2026, тобто поза вікном (needs verification) (source: [newsference.com](https://newsference.com/c/preply-ai-language-tutoring-personalized), [ageforai.com](https://ageforai.com/news/brief/how-preply-combines-ai-and-human-tutors-to-personalize-learning-f0462e2e7d8254fe)). Тональність: позитивна для Preply.
 - **xyz.pl — матеріал про польську AI-школу мов Fluentbe**: Preply згадано як найбільшу у світі платформу-посередника (180 країн, 100 тис.+ репетиторів, 90+ мов); дату не видно (needs verification) (source: [xyz.pl](https://xyz.pl/?p=220288)). Тональність: нейтральна.
 - **education.ua (02.10.2026) "Як готуватися до НМТ 2027" і zaxid.net "НМТ-2027: чому варто починати підготовку вже цього літа"**: огляди варіантів підготовки до НМТ; чи згадано Znohub/BUKI у тексті, зі сніпета не видно (needs verification) (source: [education.ua](https://www.education.ua/news/2026/10/02/yak-hotuvatysia-do-nmt-2027-osoblyvosti-dostupnykh-variantiv/), [zaxid.net](https://zaxid.net/nmt_2027_chomu_varto_pochinati_pidgotovku_vzhe_tsogo_lita_n1641803)). Тональність: нейтральна.
+
+## [2026-12-12] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-11.
+
+**Результат: нових датованих згадок за вікно (11–12.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026), osvita.ua про НМТ і англійську, профілі education.ua, вакансії DOU, Trustpilot BUKI School (165 відгуків) — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — Trustpilot (302–305 відгуків, TrustScore 4.5), PAP, спонсорований огляд portaloswiatowy.pl — вже залоговано (source: [trustpilot.com](https://ca.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Series D (21.01.2026), Progress Report (01.10.2026), Chatterbox, інтерв'ю CTO на DOU, викуп акцій (dev.ua), Newsweek-рейтинг, AI-функції / кейс OpenAI (червень 2026), Axios sponsored — вже залоговано / в [preply.md](preply.md) (source: [morningstar.com](https://www.morningstar.com/news/pr-newswire/20261001ne60529/preplys-first-annual-progress-report-finds-nearly-half-of-learners-struggle-to-apply-what-they-learn-in-real-life-despite-having-more-access-to-learning-than-ever-before), [openai.com](https://openai.com/index/preply)); Preply PL — лише help.preply.com і профілі репетиторів без дат; Superprof — cfnews.net / frenchweb.fr / planetegrandesecoles.com про M&A і ціль 100 M€, Trustpilot superprof.fr — вже в [superprof.md](superprof.md) (source: [cfnews.net](https://www.cfnews.net/L-actualite/International/Operations/M-A/Majoritaire/Superprof-decroche-la-meilleure-note-outre-Atlantique-729670)); Superprof PL — PAP, Semrush, se.pl, cenauslug.pl, poland-consult.com — вже залоговано; Tutlo — спонсорований огляд portaloswiatowy.pl і профіль pracuj.pl (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — education.ua (дослідження про дітей у Польщі, курс для вчителів 2024), osvita.ua "сайти для математики 2026" (source: [osvita.ua](https://osvita.ua/school/96073/)); AllRight — Future Perfect (kmu.gov.ua), Trustpilot (378 відгуків), education.ua (квітень 2026), вакансії DOU (source: [kmu.gov.ua](https://www.kmu.gov.ua/news/bezoplatna-anhliiska-dlia-ditei-onlain-shkola-all-right-pryiednalasia-do-movnoi-prohramy-future-perfect)); Znohub — лише архівні анонси пробного НМТ; у видачі про зміни НМТ-2027 (dou.ua, zaxid.net, interfax) Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане в цьому логу, але без дати (як нову згадку не внесено):**
+
+- **techbloat.com — огляд Superprof**: SEO-огляд платформи, дата не видна (needs verification) (source: [techbloat.com](https://www.techbloat.com/software/superprof/)). Тональність: нейтральна.
 
 ## Related pages
 
