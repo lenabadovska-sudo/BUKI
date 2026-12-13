@@ -869,3 +869,8 @@ Figma-дошка: додано нову колонку **2026-10-12** у всі�
 
 - Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: нових згадок не знайдено. Лист не надсилався. Окремо зафіксовано 1 раніше не залоговану знахідку без дати (SEO-огляд Superprof на techbloat.com).
 - `wiki/competitors/media-monitoring.md` — додано запис 2026-12-12, оновлено `Last updated`.
+
+## [2026-12-13] медіамоніторинг
+
+- Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: нових згадок не знайдено. Лист не надсилався. Окремо зафіксовано 2 раніше не залоговані знахідки без дати / не медіа-згадки (огляд цін на репетиторів на news.finance.ua з даними BUKI; промо-сторінка Preply на vouchercloud.com).
+- `wiki/competitors/media-monitoring.md` — додано запис 2026-12-13, оновлено `Last updated`.

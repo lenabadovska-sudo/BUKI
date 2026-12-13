@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 ---
 
@@ -665,6 +665,19 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Раніше не залоговане в цьому логу, але без дати (як нову згадку не внесено):**
 
 - **techbloat.com — огляд Superprof**: SEO-огляд платформи, дата не видна (needs verification) (source: [techbloat.com](https://www.techbloat.com/software/superprof/)). Тональність: нейтральна.
+
+## [2026-12-13] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-12.
+
+**Результат: нових датованих згадок за вікно (12–13.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026), osvita.ua про НМТ з математики й англійську, профілі education.ua, вакансії DOU (жовтень–листопад 2026), Trustpilot BUKI School (165 відгуків) — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — Trustpilot (302–305 відгуків, TrustScore 4.5), PAP, спонсорований огляд portaloswiatowy.pl — вже залоговано (source: [trustpilot.com](https://ca.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Series D (21.01.2026), Progress Report (01.10.2026), Chatterbox, інтерв'ю CTO на DOU, itc.ua (08.05.2026), Newsweek-рейтинг, pub crawl 10.12.2026 — вже залоговано / в [preply.md](preply.md) (source: [techcrunch.com](https://techcrunch.com/2026/01/21/language-learning-marketplace-preplys-unicorn-status-embodies-ukrainian-resilience), [morningstar.com](https://www.morningstar.com/news/pr-newswire/20261001ne60529/preplys-first-annual-progress-report-finds-nearly-half-of-learners-struggle-to-apply-what-they-learn-in-real-life-despite-having-more-access-to-learning-than-ever-before)); Preply PL — лише help.preply.com і профілі репетиторів без дат; Superprof — cfnews.net / frenchweb.fr / planetegrandesecoles.com про M&A і ціль 100 M€, Trustpilot superprof.fr — вже в [superprof.md](superprof.md) (source: [cfnews.net](https://www.cfnews.net/L-actualite/International/Operations/M-A/Majoritaire/Superprof-decroche-la-meilleure-note-outre-Atlantique-729670)); Superprof PL — PAP, Semrush, se.pl, cenauslug.pl, poland-consult.com, вакансії zielonalinia.gov.pl — вже залоговано; Tutlo — спонсорований огляд portaloswiatowy.pl (06.11.2026) і профіль pracuj.pl (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — education.ua (дослідження про дітей у Польщі), вакансія rocketjobs.pl, picodi, wykop.pl — без нових дат (source: [education.ua](https://www.education.ua/blog/48925/)); AllRight — Future Perfect (kmu.gov.ua / osvita.diia.gov.ua, 08.02.2024), Trustpilot, education.ua (source: [kmu.gov.ua](https://www.kmu.gov.ua/news/bezoplatna-anhliiska-dlia-ditei-onlain-shkola-all-right-pryiednalasia-do-movnoi-prohramy-future-perfect)); Znohub — лише архівні анонси пробного НМТ; у видачі про НМТ-2027 (dou.ua, zaxid.net, thepage.ua, interfax) Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане в цьому логу, але без дати / не медіа-згадка (як нові згадки не внесено):**
+
+- **news.finance.ua — "Скільки коштує година занять із репетитором в Україні: напрямки та ціни"**: огляд цін 2026 року (зокрема підготовка до НМТ: Київ ~395 грн/год, Одеса ~334, Львів ~313); за сніпетом, частина даних з BUKI; дату публікації не видно, сторінка недоступна з цієї сесії (needs verification) (source: [news.finance.ua](https://news.finance.ua/ua/skil-ky-koshtuye-hodyna-zanyat-iz-repetytorom-v-ukraini-napryamky-ta-ciny)). Тональність: нейтральна.
+- **vouchercloud.com — промокоди Preply**: сторінка-агрегатор знижок, оновлена 12.12.2026 (реферальна знижка 70% на перший урок, 15% для студентів) — промо-лістинг, не медіа-згадка (needs verification) (source: [vouchercloud.com](https://www.vouchercloud.com/preply-vouchers)). Тональність: нейтральна.
 
 ## Related pages
 
