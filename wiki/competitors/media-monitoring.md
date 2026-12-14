@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-13
+Last updated: 2026-12-14
 
 ---
 
@@ -678,6 +678,18 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 
 - **news.finance.ua — "Скільки коштує година занять із репетитором в Україні: напрямки та ціни"**: огляд цін 2026 року (зокрема підготовка до НМТ: Київ ~395 грн/год, Одеса ~334, Львів ~313); за сніпетом, частина даних з BUKI; дату публікації не видно, сторінка недоступна з цієї сесії (needs verification) (source: [news.finance.ua](https://news.finance.ua/ua/skil-ky-koshtuye-hodyna-zanyat-iz-repetytorom-v-ukraini-napryamky-ta-ciny)). Тональність: нейтральна.
 - **vouchercloud.com — промокоди Preply**: сторінка-агрегатор знижок, оновлена 12.12.2026 (реферальна знижка 70% на перший урок, 15% для студентів) — промо-лістинг, не медіа-згадка (needs verification) (source: [vouchercloud.com](https://www.vouchercloud.com/preply-vouchers)). Тональність: нейтральна.
+
+## [2026-12-14] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-13.
+
+**Результат: нових датованих згадок за вікно (13–14.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026, novyny.live), glavcom/espreso про ціни підготовки до НМТ, osvita.ua про НМТ з математики, профілі education.ua — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — Trustpilot (302–305 відгуків, TrustScore 4.5), PAP — вже залоговано (source: [trustpilot.com](https://ca.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Series D (21.01.2026), Progress Report (01.10.2026), Chatterbox, офіс у Нью-Йорку та нові C-level (жовтень 2026), AI-функції (серпень 2025), викуп акцій (dev.ua), інтерв'ю CTO на DOU — вже залоговано / в [preply.md](preply.md) (source: [morningstar.com](https://www.morningstar.com/news/pr-newswire/20261001ne60529/preplys-first-annual-progress-report-finds-nearly-half-of-learners-struggle-to-apply-what-they-learn-in-real-life-despite-having-more-access-to-learning-than-ever-before)); Preply PL — лише help.preply.com і профілі репетиторів без дат; Superprof — cfnews.net / frenchweb.fr про M&A і ціль 100 M€, Trustpilot superprof.fr — вже в [superprof.md](superprof.md) (source: [cfnews.net](https://www.cfnews.net/L-actualite/International/Operations/M-A/Majoritaire/Superprof-decroche-la-meilleure-note-outre-Atlantique-729670)); Superprof PL — PAP, Semrush, se.pl, cenauslug.pl, poland-consult.com, zielonalinia.gov.pl — вже залоговано; Tutlo — спонсорований огляд portaloswiatowy.pl і профіль pracuj.pl (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Mathema — архівні матеріали mon.gov.ua, fakty.com.ua (2024), forbes.ua (2022) (source: [mon.gov.ua](https://mon.gov.ua/news/onlayn-shkola-mathema-zapochatkovue-stipendialnu-programu)); AllRight — Future Perfect (osvita.diia.gov.ua, 08.02.2024) (source: [osvita.diia.gov.ua](https://osvita.diia.gov.ua/news/bezoplatni-uroki-anglijskoi-dla-ditej-onlajn-skola-all-right-priednalasa-do-movnoi-programi-future-perfect)); Znohub — лише архівні анонси пробного НМТ; у видачі про НМТ-2027 (dou.ua, zaxid.net, vikna.tv, 24tv.ua, interfax) Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане в цьому логу, але поза вікном (як нову згадку не внесено):**
+
+- **osvita.ua — "Вивчення англійської в Україні у 2026: з репетитором чи самостійно?"**: аналітика спирається на дані BUKI — середня ціна 60-хв заняття з англійської на початок 2026 року 356 грн/год (+9% до 2025), онлайн — 432 грн/год (січень 2026); за даними в тексті, публікація початку 2026 року, точну дату не видно (needs verification) (source: [osvita.ua](https://osvita.ua/news/96306/)). Тональність: нейтральна/позитивна для BUKI (BUKI як джерело ринкових даних).
 
 ## Related pages
 
