@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 ---
 
@@ -690,6 +690,18 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Раніше не залоговане в цьому логу, але поза вікном (як нову згадку не внесено):**
 
 - **osvita.ua — "Вивчення англійської в Україні у 2026: з репетитором чи самостійно?"**: аналітика спирається на дані BUKI — середня ціна 60-хв заняття з англійської на початок 2026 року 356 грн/год (+9% до 2025), онлайн — 432 грн/год (січень 2026); за даними в тексті, публікація початку 2026 року, точну дату не видно (needs verification) (source: [osvita.ua](https://osvita.ua/news/96306/)). Тональність: нейтральна/позитивна для BUKI (BUKI як джерело ринкових даних).
+
+## [2026-12-15] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-14.
+
+**Результат: нових датованих згадок за вікно (14–15.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026, novyny.live), glavcom/espreso про ціни підготовки до НМТ, osvita.ua (НМТ з математики, англійська у 2026), news.finance.ua, профілі education.ua — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — Trustpilot (302–305 відгуків), PAP, спонсорований огляд portaloswiatowy.pl (06.11.2026) — вже залоговано (source: [trustpilot.com](https://ca.trustpilot.com/review/buki.org.pl), [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Preply — Series D (21.01.2026), Progress Report (01.10.2026), Chatterbox, інтерв'ю CTO на DOU, itc.ua (08.05.2026), AI-стажування, найм за донат (dev.ua) — вже залоговано / в [preply.md](preply.md) (source: [techcrunch.com](https://techcrunch.com/2026/01/21/language-learning-marketplace-preplys-unicorn-status-embodies-ukrainian-resilience)); Preply PL — лише help.preply.com і профілі репетиторів без дат; Superprof — cfnews.net / frenchweb.fr / planetegrandesecoles.com про M&A і ціль 100 M€, techbloat.com, Trustpilot superprof.fr — вже в [superprof.md](superprof.md) (source: [cfnews.net](https://www.cfnews.net/L-actualite/International/Operations/M-A/Majoritaire/Superprof-decroche-la-meilleure-note-outre-Atlantique-729670)); Tutlo — Trustpilot (~4,1 тис. відгуків), профіль pracuj.pl, архівний проєкт "Native speaker Tutlo w mojej szkole" (2023) (source: [pracuj.pl](https://pracodawcy.pracuj.pl/profile/tutlo,4fpuvp0)); Mathema — osvita.ua "Найкращі сайти для вивчення математики у 2026", education.ua, dev.ua (DeepMind) — вже залоговано (source: [osvita.ua](https://osvita.ua/school/96073/)); AllRight — лише давніша скарга на підписки, вже залоговано; Znohub — нових згадок у видачі немає (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане, але не медіа-згадка (як нову згадку не внесено):**
+
+- **jobs.dou.ua — вакансія Preply "Senior II Full-Stack Engineer (Front-end Heavy)", Київ, 10.12.2026**: оголошення про роботу, а не публікація; підтверджує продовження найму в київському хабі (source: [jobs.dou.ua](https://jobs.dou.ua/companies/preply/vacancies/382544/)). Тональність: нейтральна.
 
 ## Related pages
 
