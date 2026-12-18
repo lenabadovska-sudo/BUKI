@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ---
 
@@ -722,6 +722,19 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Раніше не залоговане, але поза вікном / без підтвердженої згадки бренду (як нову згадку не внесено):**
 
 - **La Gazette de Montpellier (Groupe Réussite), 03.12.2026** — матеріал про бум репетиторства для старшокласників у Франції; у сніпеті Superprof не згадано, ринок поза UA/PL (needs verification) (source: [groupe-reussite.fr](https://groupe-reussite.fr/ressources/wp-content/uploads/2026/12/gazette-montpellier-groupe-reussite.pdf)). Тональність: нейтральна.
+
+## [2026-12-18] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-17.
+
+**Результат: нових датованих згадок за вікно (17–18.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026), osvita.ua (НМТ з математики, англійська у 2026), glavcom.ua, news.finance.ua, профілі education.ua, вакансії DOU, Trustpilot BUKI School (165 відгуків) — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879), [osvita.ua](https://osvita.ua/news/97411/)); BUKI PL — Trustpilot (302–305 відгуків), PAP — вже залоговано (source: [trustpilot.com](https://ca.trustpilot.com/review/buki.org.pl), [pap.pl](https://www.pap.pl/mediaroom/rynek-korepetycji-w-polsce-2025-najpopularniejsze-platformy-skala-zjawiska-i-najczesciej)); Preply — Series D (21.01.2026), Progress Report (01.10.2026), Chatterbox, інтерв'ю CTO на DOU, itc.ua (08.05.2026), викуп акцій (dev.ua), Newsweek-рейтинг — вже залоговано / в [preply.md](preply.md) (source: [techcrunch.com](https://techcrunch.com/2026/01/21/language-learning-marketplace-preplys-unicorn-status-embodies-ukrainian-resilience)); Preply PL — help.preply.com, огляди univext.com (вже залоговано) (source: [univext.com](https://univext.com/pl/blog/329/preply-recenzja-2026)); Superprof — Trustpilot (UK/CA/SE), Semrush, вакансії aplikuj.pl/jooble, спонсорований огляд portaloswiatowy.pl (06.11.2026) — вже залоговано або без дати (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Tutlo — лише той самий спонсорований огляд і профілі репетиторів на preply.com; Mathema — архівні матеріали mon.gov.ua, forbes.ua (2022), fakty.com.ua (2024), osvita.ua "сайти для математики 2026" (source: [osvita.ua](https://osvita.ua/school/96073/)); AllRight — Future Perfect (kmu.gov.ua), Trustpilot (allright.com / allrightpro.com), стажування на DOU (серпень 2026) — вже залоговано (source: [kmu.gov.ua](https://www.kmu.gov.ua/news/bezoplatna-anhliiska-dlia-ditei-onlain-shkola-all-right-pryiednalasia-do-movnoi-prohramy-future-perfect)); Znohub — лише архівні анонси пробного НМТ; у видачі про НМТ-2027 (dou.ua, education.ua, zaxid.net, 24tv.ua, interfax) Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане, але не медіа-згадка (як нову згадку не внесено):**
+
+- **Trustpilot — відгуки користувачів Preply від 17.12.2026**: за сніпетом пошуку, переважно позитивні (хвалять репетиторів), одна скарга на повільне завантаження сайту; також на сторінці є заголовок відгуку "Preply support guarantees refund on fake classes". Це поточні користувацькі відгуки, а не публікація; сторінка недоступна з цієї сесії (needs verification) (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)). Тональність: переважно позитивна.
+- **nfront.org.ua — "Знайти репетитора з англійської мови: повний гід 2026"**: гайд, де серед платформ згадуються Preply і BUKI; дату публікації не видно (needs verification) (source: [nfront.org.ua](https://nfront.org.ua/znaity-repetytora-z-anhliiskoi-movy-povnyi-hid-2026/)). Тональність: нейтральна.
 
 ## Related pages
 
