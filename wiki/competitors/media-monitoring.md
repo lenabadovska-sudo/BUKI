@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ---
 
@@ -735,6 +735,20 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 
 - **Trustpilot — відгуки користувачів Preply від 17.12.2026**: за сніпетом пошуку, переважно позитивні (хвалять репетиторів), одна скарга на повільне завантаження сайту; також на сторінці є заголовок відгуку "Preply support guarantees refund on fake classes". Це поточні користувацькі відгуки, а не публікація; сторінка недоступна з цієї сесії (needs verification) (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)). Тональність: переважно позитивна.
 - **nfront.org.ua — "Знайти репетитора з англійської мови: повний гід 2026"**: гайд, де серед платформ згадуються Preply і BUKI; дату публікації не видно (needs verification) (source: [nfront.org.ua](https://nfront.org.ua/znaity-repetytora-z-anhliiskoi-movy-povnyi-hid-2026/)). Тональність: нейтральна.
+
+## [2026-12-19] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-18.
+
+**Результат: нових датованих згадок за вікно (18–19.12.2026) не знайдено.**
+
+Усі знахідки — вже відомий, "вічнозелений" або давніший за вікно контент: BUKI — дослідження Inweb × BUKI (forbes.ua 12.10.2026, novyny.live), osvita.ua (НМТ з математики, англійська у 2026, вартість підготовки до НМТ), espreso.tv, glavcom.ua, vikna.tv, news.finance.ua, профілі education.ua, вакансії DOU (до 10.11.2026), Trustpilot BUKI School (165 відгуків) — вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879), [osvita.ua](https://osvita.ua/news/97411/)); BUKI PL — Trustpilot (302–305 відгуків), PAP (ринок 2025), спонсорований огляд portaloswiatowy.pl (06.11.2026) — вже залоговано (source: [trustpilot.com](https://ca.trustpilot.com/review/buki.org.pl)); Preply — Series D (21.01.2026), Progress Report (01.10.2026), Chatterbox, інтерв'ю CTO на DOU, itc.ua, викуп акцій (dev.ua), Newsweek-рейтинг — вже залоговано / в [preply.md](preply.md) (source: [techcrunch.com](https://techcrunch.com/2026/01/21/language-learning-marketplace-preplys-unicorn-status-embodies-ukrainian-resilience)); Superprof — Trustpilot (CA/SE), Semrush, вакансії aplikuj.pl/jooble, portaloswiatowy.pl — вже залоговано або без дати (source: [portaloswiatowy.pl](https://www.portaloswiatowy.pl/materialy-partnerow/gdzie-znalezc-dobrego-korepetytora-angielskiego-7-serwisow-ktore-warto-porownac-28185.html)); Tutlo — Trustpilot (~4,1–4,2 тис. відгуків), вакансії pracuj.pl, той самий спонсорований огляд (source: [trustpilot.com](https://au.trustpilot.com/review/tutlo.com)); Mathema — архівні mon.gov.ua, forbes.ua (2022), fakty.com.ua (2024), osvita.ua "сайти для математики 2026" (source: [osvita.ua](https://osvita.ua/school/96073/)); AllRight — Future Perfect (kmu.gov.ua), Trustpilot, вакансія DOU (08.09.2026) — вже залоговано (source: [kmu.gov.ua](https://www.kmu.gov.ua/news/bezoplatna-anhliiska-dlia-ditei-onlain-shkola-all-right-pryiednalasia-do-movnoi-prohramy-future-perfect)); Znohub — лише архівні анонси пробного НМТ; у видачі про НМТ-2027 (dou.ua, education.ua, zaxid.net, thepage.ua, interfax, censor.net) Znohub не згадується (source: [osvita.ua](https://osvita.ua/test/93968/)) (needs verification: WebSearch не підтримує фільтр за датою публікації).
+
+**Раніше не залоговане, але без підтвердженої дати у вікні / не медіа-згадка (як нову згадку не внесено):**
+
+- **PAP MediaRoom — "Mniejsze miejscowości wyprzedziły Warszawę przed maturą 2027…"** (матеріал партнерський, на замовлення BUKI): за даними платформи BUKI, з 01.01 по 22.10.2026 заявки на підготовку до матури з менших міст зросли на 56% (821 → 1281) і перевищили Варшаву (1216); частка менших міст — з 28% до 33%, Варшави — з 33% до 31%; Триміто +50%; середня ставка в менших містах 87 zł/60 хв (на 7 zł менше, ніж у столиці); коментар Oksana Tymyk (BUKI). Дата публікації не видна (дані до 22.10.2026, отже вихід — не раніше кінця жовтня 2026); сторінка недоступна з цієї сесії (needs verification) (source: [pap.pl](https://www.pap.pl/mediaroom/mniejsze-miejscowosci-wyprzedzily-warszawe-przed-matura-2027-korepetycji-najszybciej)). Тональність: позитивна для BUKI (власний PR, BUKI як джерело ринкових даних).
+- **help.preply.com (PL) — вимога до репетиторів подати форму W-9 / W-8BEN до 15.12.2026**, "без нових комісій і без зміни комісії"; довідкова сторінка, не медіа-публікація (source: [help.preply.com](https://help.preply.com/pl/articles/18327744)). Тональність: нейтральна.
+- **i.factor.ua — промо "Підготовка до НМТ з репетитором: 7 помилок, які заважають набрати 180+"**: рекламний матеріал (за сніпетом — від 08.06.2026) з цінами BUKI (англійська 420 грн/год, математика 405 грн/год) (needs verification) (source: [i.factor.ua](https://i.factor.ua/ukr/promo/pidgotovka-do-nmt-z-repetitorom-7-pomilok-yaki-zavazhayut-nabrati-180.html)). Тональність: нейтральна/позитивна для BUKI.
 
 ## Related pages
 
