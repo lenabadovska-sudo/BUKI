@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ---
 
@@ -785,6 +785,23 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** BUKI — дослідження Inweb × BUKI (12.10.2026), вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); на власній сторінці новин BUKI — старі матеріали з грудневими позначками «Оновлено», останній 15.12.2026 (source: [buki.com.ua](https://buki.com.ua/news/)); BUKI PL — порівняння платформ і цін без дат у вікні (source: [tko.pl](https://tko.pl/405701,2026,10,01,ile-kosztuja-korepetycje-online-porownujemy-ceny-na-6-popularnych-platformach)); Preply — власний блог, промокоди, інтерв'ю CTO та вакансії DOU (source: [dou.ua](https://dou.ua/lenta/interviews/voloshyn-cto-preply-about-plans-2026/)); Superprof — грудневі відгуки Trustpilot, позитивні й негативні (скарги на підписку та платний пробний урок), точних дат у вікні не видно (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com)); Tutlo — лише давні матеріали про звинувачення UOKiK (source: [rp.pl](https://www.rp.pl/konsumenci/art41563211-kosztowne-kursy-angielskiego-uokik-stawia-zarzuty-znanej-e-szkole)); Mathema — анонси 2022–2023 років (source: [mon.gov.ua](https://mon.gov.ua/news/spetsializovana-onlayn-shkola-mathema-zaproshue-na-bezkoshtovniy-kurs-iz-matematiki)); AllRight — позитивний відгук на enguide.ua від 06.12.2026, поза вікном (source: [enguide.ua](https://enguide.ua/online-courses/allright/comments)); Znohub — 8 відгуків на vidhuk.ua та старі анонси (source: [vidhuk.ua](https://www.vidhuk.ua/uk/znohub)).
 
 **Обмеження:** прямий перегляд сторінок (WebFetch) недоступний — sortiraparis.com, buki.com.ua, trustpilot.com, interfax.com.ua не входять до дозволених доменів середовища; усі дані вище — з видачі WebSearch.
+
+## [2026-12-23] — перевірка
+
+Перевірено WebSearch (укр., пол., англ., фр. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-22.
+
+**Результат: 1 нова згадка.** Це пресреліз самої компанії про глобальний ринок; Україна й Польща у видачі за цим релізом не згадуються.
+
+- **Дата:** 22.12.2026
+  **Бренд:** Superprof
+  **Джерело:** EIN Presswire — [Superprof Reaches 100 Countries and Territories After A Record Year of Global Expansion](https://www.einpresswire.com/article/964138538/superprof-reaches-100-countries-and-territories-after-a-record-year-of-global-expansion); передрук — [SignalNews Binghamton](https://signalnewsbinghamton.com/press-releases/177662/superprof-reaches-100-countries-and-territories-after-a-record-year-of-global-expansion/)
+  **Суть:** Superprof повідомляє, що доступний у 100 країнах і територіях; 35 із них додано у 2026 році, зокрема Казахстан, Гану й Уганду. За словами компанії, вона росте без зовнішніх інвестицій, коштом власного прибутку. У релізі є цитата CEO Wilfried Granier (source: [einpresswire.com](https://www.einpresswire.com/article/964138538/superprof-reaches-100-countries-and-territories-after-a-record-year-of-global-expansion)). Цифри — заява компанії; передрук зазначає, що редакція їх незалежно не перевіряла (source: [signalnewsbinghamton.com](https://signalnewsbinghamton.com/press-releases/177662/superprof-reaches-100-countries-and-territories-after-a-record-year-of-global-expansion/)).
+  **Тональність:** позитивна (власний PR компанії)
+  **Контекст:** сама новина не цілком свіжа — французькі видання писали про 100 країн раніше, за видачею WebSearch — 24.11.2026 (source: [presseagence.fr](https://presseagence.fr/paris-education-numerique-superprof-franchit-le-cap-des-100-pays-sans-levee-de-fonds/), [refrance.fr](https://refrance.fr/superprof-atteint-100-pays-un-leadership-mondial-autofinance-depuis-paris/)) (needs verification: дата). Ціль «100 країн» уже була зафіксована в [superprof.md](superprof.md).
+
+**Інше у видачі (як нову згадку не внесено):** Superprof — квест у Парижі, залоговано 22.12; ім'я переможця не знайдено; BUKI — дослідження Inweb × BUKI (12.10.2026), вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — Trustpilot (302–305 відгуків) і порівняння платформ без дат у вікні (source: [se.trustpilot.com](https://se.trustpilot.com/review/buki.org.pl)); Preply — грудневі відгуки про Preply Business на Capterra без точних дат у видачі (source: [capterra.com](https://www.capterra.com/p/252498/Preply/)), інше — Progress Report і вакансії, вже залоговано; Tutlo, Mathema, AllRight — лише старіші сторінки й відгуки; Znohub — старі анонси пробного НМТ, дати зимового пробника 2027 року не знайдено (source: [osvita.ua](https://osvita.ua/test/93968/)).
+
+**Обмеження:** відкрити пресреліз напряму не вдалося (einpresswire.com недоступний із середовища), тож усі дані вище — з видачі WebSearch, яка не має фільтра за датою публікації.
 
 ## Related pages
 
