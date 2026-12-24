@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ---
 
@@ -802,6 +802,21 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** Superprof — квест у Парижі, залоговано 22.12; ім'я переможця не знайдено; BUKI — дослідження Inweb × BUKI (12.10.2026), вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — Trustpilot (302–305 відгуків) і порівняння платформ без дат у вікні (source: [se.trustpilot.com](https://se.trustpilot.com/review/buki.org.pl)); Preply — грудневі відгуки про Preply Business на Capterra без точних дат у видачі (source: [capterra.com](https://www.capterra.com/p/252498/Preply/)), інше — Progress Report і вакансії, вже залоговано; Tutlo, Mathema, AllRight — лише старіші сторінки й відгуки; Znohub — старі анонси пробного НМТ, дати зимового пробника 2027 року не знайдено (source: [osvita.ua](https://osvita.ua/test/93968/)).
 
 **Обмеження:** відкрити пресреліз напряму не вдалося (einpresswire.com недоступний із середовища), тож усі дані вище — з видачі WebSearch, яка не має фільтра за датою публікації.
+
+## [2026-12-24] — перевірка
+
+Перевірено WebSearch (укр., пол., англ., фр. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-23.
+
+**Результат: нових датованих згадок за вікно (23–24.12.2026) не знайдено.**
+
+**Раніше не залоговане, але поза вікном (як нову згадку не внесено):**
+
+- **Superprof — ще одна французька публікація про 100 країн**, від 04.12.2026 (source: [refrance.fr](https://refrance.fr/superprof-atteint-100-pays-et-consolide-son-leadership-mondial-dans-ledtech/)). Та сама новина, що в записі 2026-12-23. Дату першого анонсу, яка там була позначена «needs verification», видача тепер підтверджує: 24.11.2026 (source: [presseagence.fr](https://presseagence.fr/paris-education-numerique-superprof-franchit-le-cap-des-100-pays-sans-levee-de-fonds/)).
+- **BUKI — власна сторінка новин:** матеріал про навчальний семінар компанії має позначку 21.12.2026, матеріал про нагороду «Вибір країни — 2023» — 17.12.2026. Це власний контент BUKI, а не медіазгадки; ймовірно, оновлення старих сторінок (assumption) (source: [buki.com.ua](https://buki.com.ua/news/)).
+
+**Інше у видачі:** BUKI — дослідження Inweb × BUKI (12.10.2026), вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — сторінки каталогу й Trustpilot, відгуків із датою у вікні не видно (source: [trustpilot.com](https://www.trustpilot.com/review/buki.org.pl)); Preply — серпневе дослідження, Progress Report, матеріали DOU та dev.ua, вже відомі; Superprof — пресреліз від 22.12.2026 і квест у Парижі, вже залоговано, ім'я переможця не знайдено; Tutlo — старі матеріали про звинувачення UOKiK (рішення у видачі немає) і недатована промоакція (source: [kuplio.pl](https://kuplio.pl/kupony/tutlo)); Mathema, AllRight — лише старіші або недатовані сторінки; Znohub — старий анонс пробного НМТ (source: [osvita.ua](https://osvita.ua/test/93968/)).
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Огляд НМТ-2027 на education.ua від 21.12.2026 відкрити не вдалося (сайт недоступний із середовища), тож чи згадані там бренди, не перевірено (needs verification) (source: [education.ua](https://www.education.ua/news/2026/12/21/nmt-2027-shcho-vidomo-pro-format-predmety-petytsii/)).
 
 ## Related pages
 

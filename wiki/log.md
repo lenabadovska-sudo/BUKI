@@ -961,3 +961,8 @@ Figma-дошка: додано нову колонку **2026-10-12** у всі�
 
 - Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: знайдено 1 нову згадку (Superprof — пресреліз від 22.12.2026 про 100 країн і територій, позитивна). Лист надіслано.
 - `wiki/competitors/media-monitoring.md` — додано запис 2026-12-23, оновлено `Last updated`.
+
+## [2026-12-24] медіамоніторинг
+
+- Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: нових згадок не знайдено. Лист не надсилався.
+- `wiki/competitors/media-monitoring.md` — додано запис 2026-12-24, оновлено `Last updated`.
