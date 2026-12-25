@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
 ---
 
@@ -817,6 +817,37 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі:** BUKI — дослідження Inweb × BUKI (12.10.2026), вже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI PL — сторінки каталогу й Trustpilot, відгуків із датою у вікні не видно (source: [trustpilot.com](https://www.trustpilot.com/review/buki.org.pl)); Preply — серпневе дослідження, Progress Report, матеріали DOU та dev.ua, вже відомі; Superprof — пресреліз від 22.12.2026 і квест у Парижі, вже залоговано, ім'я переможця не знайдено; Tutlo — старі матеріали про звинувачення UOKiK (рішення у видачі немає) і недатована промоакція (source: [kuplio.pl](https://kuplio.pl/kupony/tutlo)); Mathema, AllRight — лише старіші або недатовані сторінки; Znohub — старий анонс пробного НМТ (source: [osvita.ua](https://osvita.ua/test/93968/)).
 
 **Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Огляд НМТ-2027 на education.ua від 21.12.2026 відкрити не вдалося (сайт недоступний із середовища), тож чи згадані там бренди, не перевірено (needs verification) (source: [education.ua](https://www.education.ua/news/2026/12/21/nmt-2027-shcho-vidomo-pro-format-predmety-petytsii/)).
+
+## [2026-12-25] — перевірка
+
+Перевірено WebSearch (укр., пол., англ., фр. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-24.
+
+**Результат: 1 нова згадка у вікні (23–24.12.2026) і 2 раніше не залоговані публікації про BUKI в Польщі, старші за вікно або без дати.**
+
+**Нова згадка у вікні:**
+
+- **Дата:** 23–24.12.2026
+  **Бренд:** Preply
+  **Джерело:** Trustpilot — [сторінка відгуків Preply](https://www.trustpilot.com/review/preply.com)
+  **Суть:** три свіжі відгуки на глобальній сторінці, без прив'язки до України чи Польщі. Два — на 5 зірок: «Excellent platform» і «very flexible and cheap». Третій — від учня, який не міг забронювати уроки, бо викладач був недоступний 3 тижні; проблему вирішив агент підтримки, його роботу автор хвалить (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)). Оцінки третього відгуку у видачі немає, а його дату (23.12) підтвердив лише один із двох пошуків (needs verification).
+  **Тональність:** переважно позитивна
+
+**Раніше не залоговане (поза вікном або без дати):**
+
+- **Дата:** приблизно 16.12.2026 (за видачею — «9 днів тому», needs verification)
+  **Бренд:** BUKI (Польща)
+  **Джерело:** Strefa Edukacji — [Matura 2027 coraz bliżej. Rodzice muszą szykować pieniądze](https://strefaedukacji.pl/matura-2027-coraz-blizej-rodzice-musza-szykowac-pieniadze/ar/c5p2-29614007)
+  **Суть:** медіа використало дані BUKI: заявки на підготовку до матури поза найбільшими містами зросли на 56% (01.01–22.10.2026), середня ціна години — близько 90 zł. Є коментар Oksana Tymyk (BUKI) і застереження, що дані стосуються лише платформи BUKI, а не всього ринку (source: [strefaedukacji.pl](https://strefaedukacji.pl/matura-2027-coraz-blizej-rodzice-musza-szykowac-pieniadze/ar/c5p2-29614007)). Ті самі дані, що в релізі PAP MediaRoom із запису 2026-12-19.
+  **Тональність:** позитивна для BUKI (джерело ринкових даних)
+- **Дата:** не встановлена (дані до 22.10.2026)
+  **Бренд:** BUKI (Польща)
+  **Джерело:** ngo.pl — [Matura 2027: gdzie uczniowie najbardziej potrzebują wsparcia w nauce?](https://publicystyka.ngo.pl/matura-2027-gdzie-uczniowie-najbardziej-potrzebuja-wsparcia-w-nauce)
+  **Суть:** матеріал на тих самих даних BUKI: +56% у менших містах (821 → 1281), Вроцлав +27%, Варшава +26%, Краків +25%, Познань і Лодзь +16% (source: [ngo.pl](https://publicystyka.ngo.pl/matura-2027-gdzie-uczniowie-najbardziej-potrzebuja-wsparcia-w-nauce)).
+  **Тональність:** позитивна для BUKI
+
+**Інше у видачі (як нову згадку не внесено):** передрук того самого релізу BUKI на bomega.pl, без дати у видачі (source: [bomega.pl](https://bomega.pl/mniejsze-miejscowosci-wyprzedzily-warszawe-przed-matura-2027-korepetycji-najszybciej-szuka-sie-poza-duzymi-miastami/)); Superprof — відгуки в Google Play приблизно від 10.12.2026 зі скаргами на фейкові профілі та репетиторів, які не відповідають, поза вікном (source: [play.google.com](https://play.google.com/store/apps/details?id=com.superprof&hl=en_US)), інше вже залоговано; BUKI (Україна) — сторінки каталогу й відгуки без дат у вікні (source: [buki.com.ua](https://buki.com.ua/news/)); Tutlo — лише старі матеріали про звинувачення UOKiK, рішення у видачі немає (source: [money.pl](https://www.money.pl/gospodarka/klienci-skarzyli-sie-na-umowy-uokik-sprawdzil-szkole-jezykowa-sa-zarzuty-7101396327602848a.html)); Mathema, AllRight, Znohub — нових матеріалів у видачі немає.
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot напряму відкрити не вдалося (сайт недоступний із середовища).
 
 ## Related pages
 

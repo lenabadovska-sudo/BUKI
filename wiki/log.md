@@ -966,3 +966,8 @@ Figma-дошка: додано нову колонку **2026-10-12** у всі�
 
 - Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: нових згадок не знайдено. Лист не надсилався.
 - `wiki/competitors/media-monitoring.md` — додано запис 2026-12-24, оновлено `Last updated`.
+
+## [2026-12-25] медіамоніторинг
+
+- Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: знайдено 1 нову згадку у вікні (Preply — відгуки на Trustpilot 23–24.12.2026, переважно позитивні) і 2 раніше не залоговані публікації про BUKI в Польщі (Strefa Edukacji, ngo.pl; позитивні).
+- `wiki/competitors/media-monitoring.md` — додано запис 2026-12-25, оновлено `Last updated`.
