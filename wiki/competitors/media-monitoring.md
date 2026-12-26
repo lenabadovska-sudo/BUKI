@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 ---
 
@@ -848,6 +848,32 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** передрук того самого релізу BUKI на bomega.pl, без дати у видачі (source: [bomega.pl](https://bomega.pl/mniejsze-miejscowosci-wyprzedzily-warszawe-przed-matura-2027-korepetycji-najszybciej-szuka-sie-poza-duzymi-miastami/)); Superprof — відгуки в Google Play приблизно від 10.12.2026 зі скаргами на фейкові профілі та репетиторів, які не відповідають, поза вікном (source: [play.google.com](https://play.google.com/store/apps/details?id=com.superprof&hl=en_US)), інше вже залоговано; BUKI (Україна) — сторінки каталогу й відгуки без дат у вікні (source: [buki.com.ua](https://buki.com.ua/news/)); Tutlo — лише старі матеріали про звинувачення UOKiK, рішення у видачі немає (source: [money.pl](https://www.money.pl/gospodarka/klienci-skarzyli-sie-na-umowy-uokik-sprawdzil-szkole-jezykowa-sa-zarzuty-7101396327602848a.html)); Mathema, AllRight, Znohub — нових матеріалів у видачі немає.
 
 **Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot напряму відкрити не вдалося (сайт недоступний із середовища).
+
+## [2026-12-26] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-25.
+
+**Результат: 1 нова згадка у вікні (23–25.12.2026) і 1 раніше не залогований відгук поза вікном.**
+
+**Нова згадка у вікні:**
+
+- **Дата:** 23–25.12.2026
+  **Бренд:** Superprof
+  **Джерело:** Trustpilot — [сторінка відгуків Superprof](https://www.trustpilot.com/review/superprof.com)
+  **Суть:** серія свіжих відгуків на глобальній сторінці, без прив'язки до України чи Польщі. 25.12 — 5 зірок від викладача: платформа дала хороший доступ до учнів. 24.12 — відгук із заголовком «The worst most fraudulent website» і позитивні, зокрема «excellent platform». 23.12 — одна оцінка в 1 зірку і відгук про платформу, що захищає і репетиторів, і учнів. Головна скарга у відгуках за весь грудень — неочікуване списання за місячну підписку й відмови в поверненні коштів (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com)). Позначки дат у видачі місцями суперечливі (needs verification).
+  **Тональність:** змішана
+
+**Раніше не залоговане (поза вікном):**
+
+- **Дата:** 06.12.2026
+  **Бренд:** AllRight (Україна)
+  **Джерело:** Enguide — [відгуки про All Right](https://enguide.ua/online-courses/allright/comments)
+  **Суть:** відгук мами або тата: син (10 років) займається майже рік, школа «дуже подобається» (source: [enguide.ua](https://enguide.ua/online-courses/allright/comments)).
+  **Тональність:** позитивна
+
+**Інше у видачі (як нову згадку не внесено):** Preply — відгуки на Trustpilot за 23–24.12.2026, уже залоговано 2026-12-25, відгуків за 25.12 не знайдено (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)); Superprof — пресреліз від 22.12.2026 і квест у Парижі, уже залоговано; BUKI (Україна) — дослідження Inweb × BUKI, уже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI (Польща) — стаття Strefa Edukacji, уже залоговано, і сторінки Trustpilot без відгуків із датою у вікні (source: [trustpilot.com](https://br.trustpilot.com/review/buki.org.pl)); Tutlo — лише старі матеріали про звинувачення UOKiK, рішення у видачі немає (source: [money.pl](https://www.money.pl/gospodarka/klienci-skarzyli-sie-na-umowy-uokik-sprawdzil-szkole-jezykowa-sa-zarzuty-7101396327602848a.html)); Mathema, Znohub — нових матеріалів у видачі немає.
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot та Enguide напряму відкрити не вдалося (сайти недоступні із середовища).
 
 ## Related pages
 
