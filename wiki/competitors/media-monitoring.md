@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-26
+Last updated: 2026-12-27
 
 ---
 
@@ -874,6 +874,45 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** Preply — відгуки на Trustpilot за 23–24.12.2026, уже залоговано 2026-12-25, відгуків за 25.12 не знайдено (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)); Superprof — пресреліз від 22.12.2026 і квест у Парижі, уже залоговано; BUKI (Україна) — дослідження Inweb × BUKI, уже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI (Польща) — стаття Strefa Edukacji, уже залоговано, і сторінки Trustpilot без відгуків із датою у вікні (source: [trustpilot.com](https://br.trustpilot.com/review/buki.org.pl)); Tutlo — лише старі матеріали про звинувачення UOKiK, рішення у видачі немає (source: [money.pl](https://www.money.pl/gospodarka/klienci-skarzyli-sie-na-umowy-uokik-sprawdzil-szkole-jezykowa-sa-zarzuty-7101396327602848a.html)); Mathema, Znohub — нових матеріалів у видачі немає.
 
 **Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot та Enguide напряму відкрити не вдалося (сайти недоступні із середовища).
+
+## [2026-12-27] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-26.
+
+**Результат: 1 нова згадка у вікні (26.12.2026), 1 доповнення за 25.12.2026 і 2 раніше не залоговані теми поза вікном.**
+
+**Нова згадка у вікні:**
+
+- **Дата:** 26.12.2026 (needs verification: один пошук показав цю дату, повторний її не підтвердив)
+  **Бренд:** Preply
+  **Джерело:** Trustpilot — [сторінка відгуків Preply](https://au.trustpilot.com/review/preply.com)
+  **Суть:** два свіжі відгуки, без прив'язки до України чи Польщі. Учень зі США хвалить зручність платформи й репетитора з Японії; другий автор дякує підтримці за швидке розв'язання проблеми (source: [au.trustpilot.com](https://au.trustpilot.com/review/preply.com)).
+  **Тональність:** позитивна
+
+**Доповнення до запису 2026-12-26:**
+
+- **Дата:** 25.12.2026
+  **Бренд:** Superprof
+  **Джерело:** Trustpilot — [сторінка відгуків Superprof](https://www.trustpilot.com/review/superprof.com)
+  **Суть:** ще один відгук за 25.12 — 2 зірки, із заголовком «Predatory» (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com)). Відгуків за 26.12 не знайдено.
+  **Тональність:** негативна
+
+**Раніше не залоговане (поза вікном або без точної дати):**
+
+- **Дата:** орієнтовно середина грудня 2026 (needs verification)
+  **Бренд:** Preply
+  **Джерело:** The Express Gazette — [Gen Z Slang Predictions for 2027](https://www.express-gazette.com/culture-entertainment/gen-z-slang-predictions-for-2027-include-quiet-on-the-creek-and-meat-proxy-272377) і [друга стаття](https://www.express-gazette.com/culture-entertainment/gen-z-slang-forecasted-for-2027-includes-quiet-on-the-creek-and-boy-kibble-272394); також [khanlist.com](https://khanlist.com/story/how-to-speak-gen-z-in-2027-experts-predict-the-slang-that-64977729)
+  **Суть:** медіа переказують прогноз Preply про сленг 2027 року: інтерес до «quiet on the creek» має зрости на 126%, до «meat proxy» — на 81% (source: [express-gazette.com](https://www.express-gazette.com/culture-entertainment/gen-z-slang-predictions-for-2027-include-quiet-on-the-creek-and-meat-proxy-272377)). Основа — дані пошуку Google, опитування 1100 дорослих у Великій Британії та коментар лінгвіста Tony Thorne з King's College London (source: [preply.com](https://preply.com/en/blog/2027-slang-predictions/)).
+  **Тональність:** позитивна (Preply як джерело даних)
+- **Дата:** приблизно середина листопада 2026 (needs verification)
+  **Бренд:** BUKI (Польща)
+  **Джерело:** Strefa Edukacji — [Rodzice maturzystów muszą sięgnąć głębiej do kieszeni. Ceny korepetycji poszły w górę](https://strefaedukacji.pl/rodzice-maturzystow-musza-siegnac-glebiej-do-kieszeni-ceny-korepetycji-poszly-w-gore/ar/c5p2-29535971)
+  **Суть:** стаття на даних BUKI про подорожчання підготовки до матури: хімія коштує близько 520 zł на місяць, а учні почали шукати репетитора раніше, ніж торік, — уже в серпні (source: [strefaedukacji.pl](https://strefaedukacji.pl/rodzice-maturzystow-musza-siegnac-glebiej-do-kieszeni-ceny-korepetycji-poszly-w-gore/ar/c5p2-29535971)). Це інша стаття, ніж залогована 2026-12-25.
+  **Тональність:** позитивна для BUKI (джерело ринкових даних)
+
+**Інше у видачі (як нову згадку не внесено):** BUKI (Україна) — дослідження Inweb × BUKI, уже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI (Польща) — ngo.pl і Strefa Edukacji, уже залоговано; Tutlo — порівняльна стаття без дати у видачі (source: [aktualnosciblok.pl](https://aktualnosciblok.pl/industry-updates/tutlo-duolingo-preply-porownanie/)) і старі матеріали про звинувачення UOKiK, рішення у видачі немає (source: [uokik.gov.pl](https://uokik.gov.pl/en/a-costly-lesson-from-tutlo-president-of-uokik-presses-charges)); AllRight — відгук від 06.12.2026, уже залоговано; Mathema, Znohub — нових медіазгадок у видачі немає.
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Перевірені напряму сайти (preply.com, buki.com.ua, aktualnosciblok.pl, rankingedukacji.pl) недоступні із середовища, тож тексти й дати за першоджерелами не звірено.
 
 ## Related pages
 
