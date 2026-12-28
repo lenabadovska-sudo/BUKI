@@ -981,3 +981,8 @@ Figma-дошка: додано нову колонку **2026-10-12** у всі�
 
 - Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: знайдено 1 нову згадку у вікні (Preply — відгуки на Trustpilot, 26.12.2026, дата потребує перевірки; позитивні), 1 доповнення (Superprof — негативний відгук за 25.12.2026) і 2 раніше не залоговані теми поза вікном (Preply — прогноз сленгу 2027 в Express Gazette; BUKI Польща — Strefa Edukacji про ціни; позитивні). Лист надіслано.
 - `wiki/competitors/media-monitoring.md` — додано запис 2026-12-27, оновлено `Last updated`.
+
+## [2026-12-28] медіамоніторинг
+
+- Щоденний скан згадок BUKI/Preply/Superprof/Mathema/AllRight/Znohub/Tutlo: знайдено 1 нову згадку у вікні (Superprof — відгук на Trustpilot про списання $49, 27.12.2026, дата потребує перевірки; негативна) і 2 раніше не залоговані публікації на даних BUKI поза вікном (mig.com.ua, УНІАН; нейтрально-позитивна й позитивна).
+- `wiki/competitors/media-monitoring.md` — додано запис 2026-12-28, уточнено дату статті Strefa Edukacji, оновлено `Last updated`.

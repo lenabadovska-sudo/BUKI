@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 ---
 
@@ -913,6 +913,39 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** BUKI (Україна) — дослідження Inweb × BUKI, уже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI (Польща) — ngo.pl і Strefa Edukacji, уже залоговано; Tutlo — порівняльна стаття без дати у видачі (source: [aktualnosciblok.pl](https://aktualnosciblok.pl/industry-updates/tutlo-duolingo-preply-porownanie/)) і старі матеріали про звинувачення UOKiK, рішення у видачі немає (source: [uokik.gov.pl](https://uokik.gov.pl/en/a-costly-lesson-from-tutlo-president-of-uokik-presses-charges)); AllRight — відгук від 06.12.2026, уже залоговано; Mathema, Znohub — нових медіазгадок у видачі немає.
 
 **Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Перевірені напряму сайти (preply.com, buki.com.ua, aktualnosciblok.pl, rankingedukacji.pl) недоступні із середовища, тож тексти й дати за першоджерелами не звірено.
+
+## [2026-12-28] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-27.
+
+**Результат: 1 нова згадка у вікні (27.12.2026) і 2 раніше не залоговані публікації про BUKI в Україні поза вікном.**
+
+**Нова згадка у вікні:**
+
+- **Дата:** 27.12.2026 (needs verification: дату показав один пошук; повторний знайшов той самий відгук, але без точної дати)
+  **Бренд:** Superprof
+  **Джерело:** Trustpilot — [сторінка відгуків Superprof](https://www.trustpilot.com/review/superprof.com)
+  **Суть:** учень шукав репетитора з економіки, і з нього списали $49, хоча репетитор ще не прийняв запит і жодного уроку не було. На кілька листів із проханням повернути гроші приходила та сама автоматична відповідь; автор оскаржує платіж через банк. Прив'язки до України чи Польщі немає (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com)). Це та сама скарга на списання за підписку, що й у записі 2026-12-26.
+  **Тональність:** негативна
+
+**Раніше не залоговане (поза вікном):**
+
+- **Дата:** приблизно кінець листопада 2026 (за видачею — близько місяця тому, needs verification)
+  **Бренд:** BUKI (Україна)
+  **Джерело:** mig.com.ua (Запоріжжя) — [НМТ-2027 у Запоріжжі: курси, репетитори й ціни](https://mig.com.ua/nmt-2027-u-zaporizhzhi-de-hotuvatysia-i-skilky-tse-koshtuie/)
+  **Суть:** місцеве медіа порівнює курси й репетиторів і бере ціни з BUKI: у листопаді 2026 година підготовки з математики, історії України та української мови коштувала в середньому близько 500 грн (source: [mig.com.ua](https://mig.com.ua/nmt-2027-u-zaporizhzhi-de-hotuvatysia-i-skilky-tse-koshtuie/)).
+  **Тональність:** нейтрально-позитивна (BUKI як джерело ринкових даних)
+- **Дата:** орієнтовно літо 2026 (за видачею — близько 185 днів тому, needs verification)
+  **Бренд:** BUKI (Україна)
+  **Джерело:** УНІАН — [Скільки коштує вступ до університету](https://www.unian.ua/society/skilki-koshtuye-vstup-do-universitetu-chomu-batki-vitrachayut-blizko-50-tis-grn-shche-do-pochatku-navchannya-13422393.html)
+  **Суть:** стаття на даних BUKI: година підготовки до НМТ коштує в середньому 374 грн, заняття за рік подорожчали на 16,3%, а дев'ять місяців підготовки з двох предметів обходяться майже в 60 тис. грн (source: [unian.ua](https://www.unian.ua/society/skilki-koshtuye-vstup-do-universitetu-chomu-batki-vitrachayut-blizko-50-tis-grn-shche-do-pochatku-navchannya-13422393.html)).
+  **Тональність:** позитивна для BUKI (джерело ринкових даних)
+
+**Уточнення до запису 2026-12-25:** стаття Strefa Edukacji «Matura 2027 coraz bliżej» вийшла 15.12.2026 об 11:19, а не приблизно 16.12 (source: [strefaedukacji.pl](https://strefaedukacji.pl/matura-2027-coraz-blizej-rodzice-musza-szykowac-pieniadze/ar/c5p2-29614007)).
+
+**Інше у видачі (як нову згадку не внесено):** Preply — відгуків на Trustpilot із датою 27.12 не знайдено (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)), новин за грудень в українських медіа у видачі немає; Superprof — пресреліз від 22.12.2026 і квест у Парижі, уже залоговано; BUKI (Польща) — реліз PAP MediaRoom, ngo.pl і Strefa Edukacji, уже залоговано; BUKI (Україна) — власні старі новини з грудневою датою оновлення (source: [buki.com.ua](https://buki.com.ua/news/)); Tutlo — лише старі матеріали про звинувачення UOKiK (source: [uokik.gov.pl](https://uokik.gov.pl/en/a-costly-lesson-from-tutlo-president-of-uokik-presses-charges)); Mathema, AllRight, Znohub — нових датованих згадок у видачі немає.
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot і PAP MediaRoom напряму відкрити не вдалося (сайти недоступні із середовища), тож тексти й дати за першоджерелами не звірено.
 
 ## Related pages
 
