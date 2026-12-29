@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 ---
 
@@ -946,6 +946,34 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** Preply — відгуків на Trustpilot із датою 27.12 не знайдено (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)), новин за грудень в українських медіа у видачі немає; Superprof — пресреліз від 22.12.2026 і квест у Парижі, уже залоговано; BUKI (Польща) — реліз PAP MediaRoom, ngo.pl і Strefa Edukacji, уже залоговано; BUKI (Україна) — власні старі новини з грудневою датою оновлення (source: [buki.com.ua](https://buki.com.ua/news/)); Tutlo — лише старі матеріали про звинувачення UOKiK (source: [uokik.gov.pl](https://uokik.gov.pl/en/a-costly-lesson-from-tutlo-president-of-uokik-presses-charges)); Mathema, AllRight, Znohub — нових датованих згадок у видачі немає.
 
 **Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot і PAP MediaRoom напряму відкрити не вдалося (сайти недоступні із середовища), тож тексти й дати за першоджерелами не звірено.
+
+## [2026-12-29] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-28.
+
+**Результат: 1 нова згадка у вікні (28.12.2026) і 1 раніше не залогована стаття про Preply поза вікном.**
+
+**Нова згадка у вікні:**
+
+- **Дата:** 28.12.2026 (цю дату показали два окремі пошуки, третій — ні)
+  **Бренд:** Preply
+  **Джерело:** Trustpilot — [сторінка відгуків Preply](https://www.trustpilot.com/review/preply.com)
+  **Суть:** один пошук описав відгук із подякою службі підтримки, другий — 5-зірковий відгук про роки занять на платформі; можливо, це той самий відгук (needs verification). Прив'язки до України чи Польщі не видно (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)).
+  **Тональність:** позитивна
+
+**Раніше не залоговане (поза вікном):**
+
+- **Дата:** приблизно 23.12.2026 (визначено за числовою міткою часу в URL, needs verification)
+  **Бренд:** Preply (Україна)
+  **Джерело:** dev.ua — [стаття про найм у Preply](https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402)
+  **Суть:** Preply розповіла, як змінився найм в епоху ШІ і чому першим етапом співбесіди тепер є AI-assisted interview. Суть відновлено лише з URL, текст статті не прочитано (source: [dev.ua](https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402)).
+  **Тональність:** нейтральна (попередньо)
+
+**Не підтверджено (як нову згадку не внесено):** відгук про Preply на Trustpilot із датою 29.12.2026 показав лише один пошук, два наступні його не знайшли; відгук про повернення коштів після звернень 8, 15, 21 і 28 грудня — рік у видачі не вказано (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)).
+
+**Інше у видачі (як нову згадку не внесено):** Superprof — відгук про списання $49, уже залоговано 2026-12-28; BUKI (Україна) — дослідження Inweb × BUKI, уже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI (Польща) — реліз PAP MediaRoom і Strefa Edukacji, уже залоговано; Tutlo — лише старі матеріали про звинувачення UOKiK, рішення у видачі немає (source: [telepolis.pl](https://www.telepolis.pl/wiadomosci/tutlo-szkola-angielskiego-online-uokik-stawia-zarzuty)); Mathema, AllRight, Znohub — нових датованих згадок у видачі немає.
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot напряму відкрити не вдалося (сайт недоступний із середовища), dev.ua напряму не перевірявся, тож тексти й дати за першоджерелами не звірено.
 
 ## Related pages
 
