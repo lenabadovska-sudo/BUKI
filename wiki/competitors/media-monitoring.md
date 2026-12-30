@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ---
 
@@ -974,6 +974,24 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** Superprof — відгук про списання $49, уже залоговано 2026-12-28; BUKI (Україна) — дослідження Inweb × BUKI, уже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI (Польща) — реліз PAP MediaRoom і Strefa Edukacji, уже залоговано; Tutlo — лише старі матеріали про звинувачення UOKiK, рішення у видачі немає (source: [telepolis.pl](https://www.telepolis.pl/wiadomosci/tutlo-szkola-angielskiego-online-uokik-stawia-zarzuty)); Mathema, AllRight, Znohub — нових датованих згадок у видачі немає.
 
 **Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot напряму відкрити не вдалося (сайт недоступний із середовища), dev.ua напряму не перевірявся, тож тексти й дати за першоджерелами не звірено.
+
+## [2026-12-30] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-29.
+
+**Результат: 1 нова згадка у вікні (Preply, відгуки на Trustpilot за 29.12.2026).**
+
+**Нова згадка у вікні:**
+
+- **Дата:** 29.12.2026 (дату показали два окремі пошуки сьогодні й один учора; учора її не внесли як непідтверджену)
+  **Бренд:** Preply
+  **Джерело:** Trustpilot — [сторінка відгуків Preply](https://www.trustpilot.com/review/preply.com), [австралійська версія](https://au.trustpilot.com/review/preply.com)
+  **Суть:** у видачі описано кілька відгуків. Один автор задоволений Preply, згадує скасований репетитором урок; інший хвалить уроки англійської (5 зірок). Третій — від батьків учениці, яка вивчала економіку: репетитор сподобався, але заголовок відгуку — «Great Tutor, Inflexible Subscription and Poor Customer Service»; пауза підписки, за словами автора, діяла лише після купівлі нового пакета уроків. Дата й оцінка третього відгуку суперечливі: один пошук показав 29.12 і 5 зірок, інші цього не підтвердили (needs verification). Прив'язки до України чи Польщі не видно (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com), [au.trustpilot.com](https://au.trustpilot.com/review/preply.com), [uk.trustpilot.com](https://uk.trustpilot.com/review/preply.com)).
+  **Тональність:** змішана — позитивна щодо репетиторів, негативна щодо підписки й підтримки
+
+**Інше у видачі (як нову згадку не внесено):** Mathema — відгуки з датами 28–29.12.2026 на власних сторінках школи, це не зовнішнє джерело (source: [mathema.me](https://mathema.me/ua/tutors/reni)), і скарга на Trustpilot про два списані незаплановані уроки без точної дати (source: [trustpilot.com](https://www.trustpilot.com/review/mathema.me)); Znohub — матеріал у розділі «Новини компаній» на ukrpulse.org.ua, 2026 рік, точної дати не видно, ймовірно рекламний (source: [ukrpulse.org.ua](https://ukrpulse.org.ua/2026/novini-kompanij/znohub-pidhotovka-do-nmt-z-rezultatom-200-baliv/)); Superprof — відгуків за 29.12 не знайдено (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com?page=2)); Tutlo — рішення UOKiK у видачі немає, у підсумку штрафів за 21–27.12.2026 компанію не згадано (source: [finwire.pl](https://finwire.pl/artykuly/kary-i-zarzuty-uokik-tydzien-2026-12-21)); BUKI (Україна) — дослідження Inweb × BUKI, уже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI (Польща) — реліз PAP MediaRoom і Strefa Edukacji, уже залоговано (source: [strefaedukacji.pl](https://strefaedukacji.pl/matura-2027-coraz-blizej-rodzice-musza-szykowac-pieniadze/ar/c5p2-29614007)); AllRight — нових згадок із датою у вікні у видачі немає.
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot, dev.ua, PAP MediaRoom та ukrpulse.org.ua напряму відкрити не вдалося (сайти недоступні із середовища), тож тексти й дати за першоджерелами не звірено.
 
 ## Related pages
 
