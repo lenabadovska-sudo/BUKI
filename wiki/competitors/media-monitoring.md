@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 ---
 
@@ -992,6 +992,31 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** Mathema — відгуки з датами 28–29.12.2026 на власних сторінках школи, це не зовнішнє джерело (source: [mathema.me](https://mathema.me/ua/tutors/reni)), і скарга на Trustpilot про два списані незаплановані уроки без точної дати (source: [trustpilot.com](https://www.trustpilot.com/review/mathema.me)); Znohub — матеріал у розділі «Новини компаній» на ukrpulse.org.ua, 2026 рік, точної дати не видно, ймовірно рекламний (source: [ukrpulse.org.ua](https://ukrpulse.org.ua/2026/novini-kompanij/znohub-pidhotovka-do-nmt-z-rezultatom-200-baliv/)); Superprof — відгуків за 29.12 не знайдено (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com?page=2)); Tutlo — рішення UOKiK у видачі немає, у підсумку штрафів за 21–27.12.2026 компанію не згадано (source: [finwire.pl](https://finwire.pl/artykuly/kary-i-zarzuty-uokik-tydzien-2026-12-21)); BUKI (Україна) — дослідження Inweb × BUKI, уже залоговано (source: [forbes.ua](https://forbes.ua/news/repetitori-v-ukrayini-podorozcali-na-16-za-rik-doslidzennia-12102026-42879)); BUKI (Польща) — реліз PAP MediaRoom і Strefa Edukacji, уже залоговано (source: [strefaedukacji.pl](https://strefaedukacji.pl/matura-2027-coraz-blizej-rodzice-musza-szykowac-pieniadze/ar/c5p2-29614007)); AllRight — нових згадок із датою у вікні у видачі немає.
 
 **Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot, dev.ua, PAP MediaRoom та ukrpulse.org.ua напряму відкрити не вдалося (сайти недоступні із середовища), тож тексти й дати за першоджерелами не звірено.
+
+## [2026-12-31] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2026-12-30.
+
+**Результат: нових датованих згадок за вікно (30–31.12.2026) не знайдено.**
+
+**Раніше не залоговане, але поза вікном (як нову згадку не внесено):**
+
+- **Дата:** 22.12.2026 (один пошук показав 28.12, інший уточнив, що 28.12 — дата коментарів під текстом; needs verification)
+  **Бренд:** Preply (Україна)
+  **Джерело:** DOU — [інтерв'ю з CTO Preply Дмитром Волошиним](https://dou.ua/lenta/interviews/dmytro-voloshyn-preply-interview/)
+  **Суть:** інженери Preply майже перестали писати код руками, на 2027 рік планують найняти понад 100 технічних фахівців. За одним із пошуків, у компанії понад 900 людей, з них 230 розробників, і вона вперше викупила частину опціонів у співробітників; повторний пошук цих цифр не підтвердив (needs verification) (source: [dou.ua](https://dou.ua/lenta/interviews/dmytro-voloshyn-preply-interview/)). Переказ вийшов на TechToday, орієнтовно 24.12.2026 (source: [techtoday.in.ua](https://techtoday.in.ua/en/news-en/ai-programmer-job-interviews-preply-234416.html)). Ймовірно, стаття dev.ua із запису 2026-12-29 спирається на те саме інтерв'ю (assumption).
+  **Тональність:** нейтрально-позитивна
+- **Дата:** орієнтовно жовтень 2026 (за видачею — близько 70 днів тому, needs verification)
+  **Бренд:** BUKI (Україна)
+  **Джерело:** Vector — [Скільки коштують репетитори для НМТ: порівняння цін у містах України](https://vctr.media/ua/do-87-000-grn-na-misyacz-skilky-v-riznyh-mistah-koshtuyut-repetytory-ta-pidgotovka-do-nmt-353481/)
+  **Суть:** порівняння цін на даних BUKI: година підготовки до НМТ у Києві коштує в середньому 395 грн, в Одесі — 334, у Дніпрі — 324, у Харкові — 317, у Львові — 313 (source: [vctr.media](https://vctr.media/ua/do-87-000-grn-na-misyacz-skilky-v-riznyh-mistah-koshtuyut-repetytory-ta-pidgotovka-do-nmt-353481/)). Є переказ на «Знай ЮА» (source: [deti.znaj.ua](https://deti.znaj.ua/570350-do-86-000-grn-na-rik-za-repetitoriv-skilki-koshtuye-pidgotovka-do-nmt-u-mistah-ukrajini)).
+  **Тональність:** позитивна для BUKI (джерело ринкових даних)
+
+**Контекст ринку (не згадка брендів):** 30.12.2026 (дата за міткою часу в URL) dev.ua написав, що НМТ-2027 може залишитися без обов'язкової математики. За моделлю «2+1» для всіх обов'язковими були б українська мова та історія України, а третій предмет залежав би від спеціальності. Рішення ще немає: формат має визначити Верховна Рада, яка завершила пленарну роботу 2026 року без нього (source: [dev.ua](https://dev.ua/en/news/shcho-v-2027-mu-rotsi-1798646857), [erudyt.net](https://erudyt.net/pidgotovka-do-zno/nmt-2027-bez-obov-iazkovoi-matematyky-zelenskyy-ozvuchyv-rektoram-model-2-1.html)). Це може вплинути на попит на підготовку з математики (assumption).
+
+**Інше у видачі (як нову згадку не внесено):** Preply — відгуків на Trustpilot за 30.12 не знайдено, відгук за 29.12 уже залоговано (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)); Superprof — один відгук має позначку «0 days ago» без точної дати (needs verification) (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com)), пресреліз від 22.12.2026 і квест у Парижі вже залоговано; BUKI (Україна) — власна новина про запуск у Мексиці з позначкою 17.12.2026, але той самий заголовок у списку новин датовано 28.01.2025, тож це оновлення старої сторінки (assumption) (source: [buki.com.ua](https://buki.com.ua/news/buki-rozshyryuye-horyzonty-mizhnarodnyy-servis-iz-poshuku-repetytoriv-rozpochynaye-robotu-v-meksytsi/)); BUKI (Польща) — лише сторінки каталогу й старі огляди цін (source: [rankingedukacji.pl](https://www.rankingedukacji.pl/blog/rynek-korepetycji-w-polsce)); Tutlo — рішення UOKiK у видачі немає, лише звинувачення 2024 року (source: [wiihkielce.pl](https://www.wiihkielce.pl/komunikaty-uokik)); Mathema, AllRight, Znohub — нових згадок із датою у вікні немає.
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot, dou.ua і buki.com.ua напряму відкрити не вдалося (сайти недоступні із середовища), інші сайти напряму не перевірялися, тож тексти й дати за першоджерелами не звірено.
 
 ## Related pages
 
