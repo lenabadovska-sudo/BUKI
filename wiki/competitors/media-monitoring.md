@@ -4,7 +4,7 @@ Summary: Щоденний моніторинг нових згадок BUKI, Pre
 
 Sources: WebSearch-перевірки, дати вказані в кожному записі.
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 ---
 
@@ -1043,6 +1043,31 @@ BUKI — вакансії DOU, огляд osvita.ua, Trustpilot UA (квітен
 **Інше у видачі (як нову згадку не внесено):** Preply — критичний відгук від 14.12.2026 про неповернення залишку коштів, поза вікном (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)); Superprof — один пошук описав найсвіжіші відгуки як «близько доби тому», але уточнювальний пошук відгуків за 30–31.12 не знайшов, найновіші з датою — 19–21.12.2026 (source: [ie.trustpilot.com](https://ie.trustpilot.com/review/superprof.com)); BUKI (Україна) — лише сторінки каталогу та матеріали 2026 року про ціни, підсумків року у видачі немає (source: [buki.com.ua](https://buki.com.ua/news/skilki-kostuiut-zaniattia-z-repetitorom-v-ukrayini-u-2026-roci/)); BUKI (Польща) — лише сторінки каталогу (source: [buki.org.pl](https://buki.org.pl/korepetycje/historia/)); Mathema — відгуки за 04–05.12.2026 на власному сайті школи, не зовнішнє джерело (source: [mathema.me](https://mathema.me/vidhuky/)); Tutlo — рішення UOKiK у видачі немає, лише старі матеріали про звинувачення (source: [bankier.pl](https://www.bankier.pl/wiadomosc/Tutlo-z-zarzutami-UOKiK-Warunki-oplat-w-umowach-moga-byc-niezrozumiale-8858335.html)); AllRight, Znohub — нових згадок із датою у вікні немає.
 
 **Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot, locayo.app, rankingedukacji.pl і dziennikwschodni.pl напряму відкрити не вдалося (сайти недоступні із середовища), інші сайти напряму не перевірялися, тож тексти й дати за першоджерелами не звірено.
+
+## [2027-01-02] — перевірка
+
+Перевірено WebSearch (укр., пол., англ. запити) наявність нових згадок брендів: BUKI, Preply, Superprof, Mathema, AllRight, Znohub (Україна) та BUKI, Preply, Superprof, Mathema, AllRight, Tutlo (Польща). Попередній запис — 2027-01-01.
+
+**Результат: 2 нові згадки у вікні (Superprof і Preply, відгуки на Trustpilot).**
+
+**Нові згадки у вікні:**
+
+- **Дата:** 31.12.2026 – 01.01.2027 (списання — 31.12; відгук один пошук датував 31.12, інший — 01.01)
+  **Бренд:** Superprof
+  **Джерело:** Trustpilot — [сторінка відгуків Superprof](https://www.trustpilot.com/review/superprof.com)
+  **Суть:** 31 грудня з клієнта списали ще £39 за місячну підписку, а скасувати її в кабінеті не вдалося. Підписку згодом скасували, але гроші повернути відмовилися. Цей відгук описали чотири окремі пошуки. Валюта вказує на Велику Британію (assumption), прив'язки до України чи Польщі не видно (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com)).
+  **Тональність:** негативна
+- **Дата:** 01.01.2027 (дату показав лише один пошук, needs verification)
+  **Бренд:** Preply
+  **Джерело:** Trustpilot — [сторінка відгуків Preply](https://www.trustpilot.com/review/preply.com)
+  **Суть:** кілька відгуків, здебільшого схвальних: хвалять платформу, підтримку й перший урок. Репетитор, якому подобається викладати на Preply, просить додати на дошку інтерактивні HTML-уроки, бо зараз може лише показувати екран. Сам відгук репетитора знайшов і другий пошук, але без дати. Прив'язки до України чи Польщі не видно (source: [trustpilot.com](https://www.trustpilot.com/review/preply.com)).
+  **Тональність:** переважно позитивна
+
+**Не підтверджено (як нову згадку не внесено):** інші відгуки про Superprof за 31.12–01.01 — подяка від репетитора, скарга на «шахрайство» і відгук репетитора, який оплатив Premium і не отримав учнів; кожен показав лише один пошук, без деталей (source: [trustpilot.com](https://www.trustpilot.com/review/superprof.com)).
+
+**Інше у видачі (як нову згадку не внесено):** Preply — угода з Chatterbox, за якою клієнти переходять із січня 2027, уже залогована (source: [dealroom.co](https://app.dealroom.co/news/note/preply-acquires-refugee-staffed-language-startup-chatterbox)); BUKI (Україна) — лише власні сторінки й каталог (source: [buki.com.ua](https://buki.com.ua/tutors-online/anhliiska-mova/)); BUKI (Польща) — найновіший датований відгук у видачі за листопад 2025 (source: [trustpilot.com](https://www.trustpilot.com/review/buki.org.pl)); Mathema — скарга на Education.ua від 18.09.2026 про 13 невикористаних оплачених уроків, поза вікном (source: [education.ua](https://www.education.ua/courses/company/34063/)); AllRight — відгук за грудень 2026 без точної дати (source: [enguide.ua](https://enguide.ua/online-courses/allright)); Tutlo — рішення UOKiK у видачі немає, лише звинувачення 2024 року (source: [telepolis.pl](https://www.telepolis.pl/wiadomosci/tutlo-szkola-angielskiego-online-uokik-stawia-zarzuty)); Znohub — нових згадок немає.
+
+**Обмеження:** дані — лише з видачі WebSearch, яка не має фільтра за датою публікації. Trustpilot і enguide.ua напряму відкрити не вдалося (сайти недоступні із середовища), інші сайти напряму не перевірялися, тож тексти й дати за першоджерелами не звірено.
 
 ## Related pages
 
